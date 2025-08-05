@@ -1,0 +1,1474 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://teoriadedecision.github.io/guia-instruccional/UNIDAD6/">
+      
+      
+        <link rel="prev" href="../UNIDAD5/">
+      
+      
+        <link rel="next" href="../UNIDAD8/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Unidad 6 - Teoría de Decisión Guía Instruccional</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unidad-6" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-header__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Teoría de Decisión Guía Instruccional
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Unidad 6
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-nav__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Teoría de Decisión Guía Instruccional
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Inicio
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Contenidos
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Contenidos
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CUBIERTA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cubierta
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CONTRAPORTADA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contraportada
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PORTADILLA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Portadilla
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INDICE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Indice
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INTRODUCCION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introducción
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PAUTAS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Pautas de Estudio de La guía Instruccional
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ICONOS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Iconos empleados en la guía
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo I
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 1
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOII/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo II
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 5
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Unidad 6
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 6
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#la-actitud-del-decisor-ante-el-riesgo" class="md-nav__link">
+    <span class="md-ellipsis">
+      LA ACTITUD DEL DECISOR ANTE EL RIESGO
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LA ACTITUD DEL DECISOR ANTE EL RIESGO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introducción
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 6
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 6
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ampliacion-de-conocimientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      AMPLIACIÓN DE CONOCIMIENTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 8
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#la-actitud-del-decisor-ante-el-riesgo" class="md-nav__link">
+    <span class="md-ellipsis">
+      LA ACTITUD DEL DECISOR ANTE EL RIESGO
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LA ACTITUD DEL DECISOR ANTE EL RIESGO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introducción
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 6
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 6
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ampliacion-de-conocimientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      AMPLIACIÓN DE CONOCIMIENTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unidad-6">UNIDAD 6</h1>
+<h2 id="la-actitud-del-decisor-ante-el-riesgo">LA ACTITUD DEL DECISOR ANTE EL RIESGO</h2>
+<h3 id="introduccion">Introducción</h3>
+<p>El comportamiento y los valores del decisor dependerán de la información recibida en una situación de incertidumbre y del conocimiento de las consecuencias unidas a cada alternativa. Como complemento, el decisor dispone de una función de utilidad como orientación en la preferencia de ordenación o jerarquización de todas las consecuencias, y su comportamiento revelará su actitud ante el problema de decisión, la cual puede ser adversa al riesgo, propensa al riesgo o neutral ante el riesgo. De acuerdo con ello, se dice que si el decisor adopta una actitud adversa al riesgo es porque prefiere obtener el beneficio esperado con certeza. Por el contrario, si el decisor posee una actitud propensa al riesgo, preferirá arriesgarse a las probabilidades de obtener o no algún beneficio, y con una actitud neutra resulta indiferente el beneficio esperado u obtenido con certeza. Con base en lo anterior y con el estudio de esta unidad, la cual forma parte de los contenidos desarrollados en el trabajo práctico de la asignatura, el estudiante podrá determinar la estrategia a seguir para solucionar un problema de decisión de forma óptima haciendo uso de la función de utilidad.</p>
+<hr />
+<h3 id="objetivo-unidad-6">OBJETIVO UNIDAD 6</h3>
+<p>Determinar la estrategia óptima a seguir en un problema de decisiones utilizando la Función de Utilidad del decisor.</p>
+<hr />
+<p><strong>Sinopsis del contenido:</strong> Teoría de la Utilidad, Función de Utilidad, Determinación de la actitud del decisor ante el riesgo, Utilización de la Función de Utilidad en el proceso de Decisión.</p>
+<hr />
+<h3 id="instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-6">Instrucciones y recomendaciones para el estudio del contenido de la Unidad 6</h3>
+<ol>
+<li>Estudie en el Texto UNA "Teoría de Decisiones" la Unidad 7 "La actitud del decisor ante el riesgo", con el propósito de conocer el contenido relacionado a la unidad.</li>
+<li>Identifique los conceptos más importantes utilizados en el contenido de la unidad para facilitar su aplicación en la resolución de los ejercicios propuestos.</li>
+<li>Realice el ejercicio de autoevaluación que se encuentra al final de la unidad para verificar los conocimientos adquiridos con el estudio de los contenidos definidos y realice la retroalimentación correspondiente.</li>
+<li>Estudie en el texto de "Selección de Lecturas UNA", la lectura 6.1 "Evaluación subjetiva de las consecuencias monetarias (Teoría de utilidad)", para identificar conceptos que sirvan como complemento a los identificados en 6.2.</li>
+</ol>
+<hr />
+<h3 id="para-recordar">PARA RECORDAR</h3>
+<p><strong>Función de Utilidad:</strong> Para definir la utilidad se consideran las necesidades de las personas cuando se consumen bienes y servicios y el nivel de satisfacción relacionado a las mismas. En este sentido, la teoría considera este nivel como utilidad y representa su función como se muestra a continuación:</p>
+<div class="arithmatex">\[U = f(X_1, X_2, X_3, X_n)\]</div>
+<p>Donde <span class="arithmatex">\(U\)</span> es el nivel de la utilidad y <span class="arithmatex">\(X\)</span> son los bienes y/o servicios que consume una determinada persona. De acuerdo con ello, se dice que la utilidad es un concepto ordinal, es decir, si <span class="arithmatex">\(U(x)=6\)</span> y <span class="arithmatex">\(U(y)=2\)</span>, entonces <span class="arithmatex">\(x\)</span> es estrictamente preferida a <span class="arithmatex">\(y\)</span>, pero <span class="arithmatex">\(x\)</span> no es tres veces preferida sobre <span class="arithmatex">\(y\)</span>.</p>
+<p>Si una función de utilidad se incorpora al momento de analizar un problema de decisión, esta se debe construir ajustada a las preferencias y valores del decisor. En este caso, la clave para considerar que la función de utilidad se ajusta al decisor es determinar si este se muestra o no indiferente ante dos cursos de acción alternativos si los dos tienen la misma utilidad esperada.</p>
+<p>Se dice entonces que para construir una función de utilidad se debe:</p>
+<ol>
+<li>Hacer al decisor una oferta hipotética de obtener una gran suma de dinero con probabilidad <span class="arithmatex">\(p\)</span> o nada.</li>
+<li>Para cada una de las pequeñas cantidades se le pide al decisor que elija un valor de <span class="arithmatex">\(p\)</span> que lo vuelva indiferente ante la oferta y la obtención definitiva de esa cantidad de dinero.</li>
+</ol>
+<p>Cuando se usa la función de utilidad, para medir el valor relativo de los distintos valores monetarios posibles, la regla de Bayes sustituye los pagos monetarios por las utilidades correspondientes. Por lo tanto, la acción o serie de acciones óptimas son las que maximizan la utilidad esperada.</p>
+<p><strong>Ejemplo:</strong> Actualmente una empresa no atraviesa por una situación financiera sólida y está operando con poco capital, por lo que una pérdida de 100.000,00 BsF, sería bastante seria. Sin embargo, el peor escenario sería conseguir 30.000,0 BsF y después todavía perder 100.000 BsF. Por otro lado, si se genera una ganancia de 700.000 BsF, daría a la empresa una base financiera sólida.</p>
+<p>Para aplicar la función de utilidad a este problema de decisiones, es necesario conocer todos los gastos posibles de la empresa, los cuales se muestran a continuación, representados en forma tabular:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Pago monetario</th>
+<th style="text-align: center;">Utilidad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">-130</td>
+<td style="text-align: center;">-150</td>
+</tr>
+<tr>
+<td style="text-align: center;">-100</td>
+<td style="text-align: center;">-105</td>
+</tr>
+<tr>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">60</td>
+</tr>
+<tr>
+<td style="text-align: center;">90</td>
+<td style="text-align: center;">90</td>
+</tr>
+<tr>
+<td style="text-align: center;">670</td>
+<td style="text-align: center;">580</td>
+</tr>
+<tr>
+<td style="text-align: center;">700</td>
+<td style="text-align: center;">600</td>
+</tr>
+</tbody>
+</table>
+<p>Igualmente se presenta el siguiente árbol de decisión:</p>
+<pre class="mermaid"><code>---
+config:
+  theme: neutral
+---
+
+flowchart LR
+%% nodos de decisión
+dec1@{shape: rect, label: "123 a", }
+dec2@{shape: rect, label: "60 c"}
+dec3@{shape: rect, label: "270 d"}
+dec4@{shape: rect, label: "100 e"}
+%% nodos de incertidumbre
+in1@{shape: circ, label: "123 b"}
+in2@{shape: circ, label: "15,7 f"}
+in3@{shape: circ, label: "270 g"}
+in4@{shape: circ, label: "100 h"}
+%% nodos terminales
+t1@{shape:text, label: "670"}
+t2@{shape:text, label: "-130"}
+t3@{shape:text, label: "60"}
+t4@{shape:text, label: "670"}
+t5@{shape:text, label: "-130"}
+t6@{shape:text, label: "60"}
+t7@{shape:text, label: "700"}
+t8@{shape:text, label: "-100"}
+t9@{shape:text, label: "90"}
+%% árbol de decisión 
+subgraph "Árbol de Decisión"
+direction LR
+  dec1 ---|"Incrementar &lt;br&gt; Producción"| in1;
+  in1 ---|Desfavorable &lt;br&gt; 0,7| dec2;
+  dec2 ---|comprar| in2;
+  in2 ---|Pérdida| t1;
+  in2 ---|1/7| t2;
+  dec2 ---|Vender &lt;br&gt; Ganancia &lt;br&gt; 6/7| t3;
+  in1 ---|Favorable &lt;br&gt; 0,3| dec3;
+  dec3 ---|Comprar| in3;
+  in3 ---|Pérdida &lt;br&gt; 1/2| t4;
+  in3 ---|Vender &lt;br&gt; Ganancia &lt;br&gt; 1/2| t5;
+  dec3 ---|Vender &lt;br&gt; Ganancia &lt;br&gt; 1/2| t6;
+  dec1 ---|Normal| dec4;
+  dec4 ---|Comprar| in4;
+  in4 ---|Pérdida &lt;br&gt; 1/4| t7;
+  in4 ---|Vender &lt;br&gt; Ganancia &lt;br&gt; 3/4| t8;
+  dec4 ---|Vender &lt;br&gt; Ganancia &lt;br&gt; 1/2| t9;
+end</code></pre>
+<p>Los valores de utilidad presentados se obtuvieron de la siguiente manera:</p>
+<p>El punto de inicio adecuado para construir la función de utilidad es considerar el peor y el mejor de los escenarios.</p>
+<p>Suponga que solo se tienen dos alternativas:</p>
+<ul>
+<li><strong>Alternativa 1:</strong> No hacer nada, lo que generaría una utilidad = 0 y pago = 0.</li>
+<li><strong>Alternativa 2:</strong> Probabilidad <span class="arithmatex">\(p\)</span> pago 700; Probabilidad <span class="arithmatex">\(1-p\)</span> pago -130.</li>
+</ul>
+<p>Se plantea entonces la interrogante: ¿Qué valor de <span class="arithmatex">\(p\)</span> haría que el decisor fuera indiferente ante las dos alternativas?</p>
+<p>De acuerdo con lo anterior, suponga que la elección del decisor es <span class="arithmatex">\(p = 1/5\)</span>. Entonces se tiene, aplicando la formula de utilidad, lo siguiente:</p>
+<div class="arithmatex">\[\frac{4}{5} U(-130) + \frac{1}{5} U(700) = 0\]</div>
+<p>Uno de los valores de <span class="arithmatex">\(U(-130)\)</span> y <span class="arithmatex">\(U(700)\)</span> puede establecerse arbitrariamente, con la salvedad de que el primero sea negativo y el segundo positivo.</p>
+<p>Suponga que se selecciona <span class="arithmatex">\(U(-130) = -150\)</span> y <span class="arithmatex">\(U(700) = 600\)</span>. Sustituyendo, se tiene:</p>
+<div class="arithmatex">\[\frac{4}{5} (-150) + \frac{1}{5} (600) = 0\]</div>
+<p>Igualmente, para identificar <span class="arithmatex">\(U(-100)\)</span>, se selecciona un valor de <span class="arithmatex">\(p\)</span> que le permita al decisor ser indiferente entre un pago de -130 con probabilidad <span class="arithmatex">\(p\)</span> o la de definitivamente incurrir en un pago de -100.</p>
+<p>Si <span class="arithmatex">\(p = 0.7\)</span>, entonces <span class="arithmatex">\(U(-100) = p U(-130) = 0.7(-150) = -105\)</span>.</p>
+<p>Para obtener <span class="arithmatex">\(U(90)\)</span>, se selecciona un valor de <span class="arithmatex">\(p\)</span> que le permita al decisor ser indiferente entre un pago de 700 con probabilidad <span class="arithmatex">\(p\)</span> o la obtención de un pago definitivo de 90.</p>
+<p>Si <span class="arithmatex">\(p = 0.15\)</span>, entonces <span class="arithmatex">\(U(90) = p U(700) = 0.15(600) = 90\)</span>.</p>
+<p>Los valores obtenidos se pueden representar de forma gráfica como sigue:</p>
+<p><img alt="Gráfico de función de utilidad. El gráfico muestra una línea diagonal ascendente desde la esquina inferior izquierda hasta la esquina superior derecha, representando la relación entre el pago monetario en el eje horizontal y la utilidad total en el eje vertical. Los ejes están etiquetados con valores numéricos: el eje horizontal tiene marcas de -200, -100, 100, 200, 300, 400, 500, 600 y 700; el eje vertical tiene marcas de -200, -100, 100, 200, 300, 400, 500, 600 y 700. El fondo es blanco y el gráfico transmite una sensación neutral y analítica, enfocada en la representación matemática de la utilidad." src="../assets/FU26P50A.svg" />
+En la figura el eje vertical es la utilidad total y el eje horizontal las cantidades que representan el pago monetario. A partir de ello, se analiza cómo evoluciona la utilidad a medida que aumenta este pago monetario. Observe que el resultado de la función de utilidad de un número es en esencia igual a ese número para valores pequeños, sean estos positivos o negativos, y después se separa gradualmente para valores grandes.</p>
+<p>Se dice que el uso de la teoría de la utilidad refleja la actitud del decisor respecto al riesgo. De acuerdo con ello, dada la función de utilidad de la empresa, se considera en el proceso de toma de decisiones las utilidades y los pagos monetarios.</p>
+<p><strong>Determinación de la actitud del decisor ante el riesgo:</strong> En muchas ocasiones los decisores no están dispuestos a correr riesgos aunque la ganancia esperada sea mucho mayor. De acuerdo con ello, se pueden transformar los valores monetarios a una escala apropiada que refleje las preferencias del decisor, llamada función de utilidad.</p>
+<p>Si se consideran las situaciones de riesgo o incertidumbre en las que se haga uso de las loterías, el decisor puede tener una actitud de aversión, de riesgo o puede ser indiferente a los resultados a obtener. En un primer acercamiento a las causas de este comportamiento se resalta la forma en como las personas perciben el beneficio reportado por una lotería, el cual depende de múltiples factores diferentes o no para cada individuo. Con base en ello, se pueden especificar los posibles factores relacionados al comportamiento de los decisores:</p>
+<ol>
+<li><strong>La riqueza personal del decisor:</strong> indudablemente, no proporciona la misma utilidad un determinado valor a un individuo rico que a uno pobre. Por el mismo motivo, el límite de los riesgos que se está dispuesto a asumir es mayor para las personas que poseen mayor fortuna.</li>
+<li><strong>La actitud personal ante la sensación de riesgo:</strong> el riesgo en este juego lo introduce la posibilidad de no ganar y por tanto de perder la cantidad que se había pagado inicialmente por jugar.</li>
+<li><strong>Las características de entorno que rodean la decisión:</strong> en distintas situaciones las personas no se comportan de la misma manera ante la misma decisión.</li>
+<li><strong>La capacidad de reflexión y evaluación racional del individuo</strong> y, por tanto, aprendizaje y entrenamiento previo.</li>
+<li><strong>El estado de ánimo.</strong></li>
+<li><strong>La prisa con la que se deba tomar la decisión.</strong></li>
+</ol>
+<p><strong>Ejemplo:</strong> Suponga que se le ofrece a una persona dos alternativas: la primera incluye el 50% de posibilidades de ganar 10.000 BsF, y el 50% de posibilidades de no ganar nada; la segunda alternativa le ofrece ganar 4.000 BsF fijos.</p>
+<p>De acuerdo a las alternativas presentadas se realiza el cálculo de los resultados esperados por lo que se tiene:</p>
+<p><span class="arithmatex">\(\begin{aligned}
+    E[p(A_1,q)] &amp;= 0.5 \times 10.000 \text{ BsF} + 0.5 \times 0 = 5.000 \text{ BsF}\\
+    E[p(A_2,q)] &amp;= 1 \times 4.000 \text{ BsF} = 4.000 \text{ BsF}
+    \end{aligned}\)</span></p>
+<p>Aunque la alternativa 1 tiene un pago esperado mayor, muchas personas preferirán los 4.000 BsF fijos.</p>
+<p><strong>Utilización de la función de utilidad en el proceso de decisión:</strong> El concepto de utilidad se utiliza con el objeto de medir el provecho que tiene el dinero para el decisor en lo individual. Igualmente con este concepto se puede explicar por qué, por ejemplo, algunas personas compran billetes de lotería por un costo mucho menor al valor del premio, para estas personas, el costo del billete es menos que el premio, independientemente del monto del mismo. Por lo tanto, para tomar una decisión acertada considerando la actitud que tiene el decisor con respecto al riesgo, se debe convertir la matriz de beneficios monetarios en una matriz de utilidad. La principal pregunta sería: ¿Cómo se mide la función de la utilidad con cada decisor?</p>
+<p>Una función es algo que hace algo, en este caso, una función de utilidad transforma o convierte los valores monetarios hacia los resultados, con dos valores finales de utilidad 0 y 100. En otras palabras, la función de utilidad determina el grado de sensibilidad de las preferencias del decisor.</p>
+<hr />
+<h3 id="ampliacion-de-conocimientos">AMPLIACIÓN DE CONOCIMIENTOS</h3>
+<p>Para complementar la información utilizada hasta el momento y ampliar sus conocimientos, solicite en la Sala de Recursos Múltiples/Biblioteca de su Centro Local el libro "Investigación de Operaciones: El arte de la toma de decisiones". Año de publicación: 1996, 1ª Edición. Autores: K. Mathur y D. Solow. Editorial: Prentice Hall. En este libro consulte el Capítulo 11 "Análisis de Decisiones", específicamente el punto 11.7 y 11.3 relacionado a la "Toma de decisiones usando teoría de utilidades" (pág. 611).</p>
+<h3 id="consulta-en-la-web">CONSULTA EN LA WEB</h3>
+<ul>
+<li><strong>Herramientas para el Análisis de Decisión - Análisis de Decisiones Riesgosas</strong> </li>
+</ul>
+<p><a href="https://web.archive.org/web/20250614101738/http://home.ubalt.edu/ntsbarsh/opre640S/SpanishP.htm">http://home.ubalt.edu/ntsbarsh/opre640s/SpanishP.htm</a></p>
+<ul>
+<li><strong>Aspectos conceptuales básicos de ingeniería económica</strong> </li>
+</ul>
+<p><a href="http://wdp.universia.edu.ve/download.php%3Ffilename%3Daspectos_conceptuales_bsicos_de_ingeniera_econmica.doc">http://www.universia.edu.ve/download.php%filename%3Daspectos_conceptuales_bscos_de_ingenieria_econmica.doc</a></p>
+<ul>
+<li><strong>Teoría de decisiones</strong> </li>
+</ul>
+<p><a href="http://fce.unse.edu.ar/eoperativa/apuntesteoricos/teoriaDecisiones.pdf">http://fce.unse.edu.ar/eoperativa/apuntesteoricos/teoriaDecisiones.pdf</a></p>
+<hr />
+<h3 id="ejemplo">EJEMPLO</h3>
+<p>Para resolver este ejemplo se tomará como base la información proporcionada en el ejemplo de la Unidad 1 y 5.</p>
+<p>De acuerdo con el rendimiento obtenido el decisor debe decidir entre dos alternativas:
+<span class="arithmatex">\(A_1\)</span> = Comprar la parcela en A
+<span class="arithmatex">\(A_2\)</span> = Comprar la parcela en B</p>
+<p>Y partiendo de la demanda que se proyecta para los próximos años y las probabilidades asociadas, los resultados que se consideran son los siguientes:</p>
+<p><span class="arithmatex">\(R_1\)</span> = Se construye en el lugar A y la demanda es alta</p>
+<p><span class="arithmatex">\(R_2\)</span> = Se construye en el lugar A y la demanda es media</p>
+<p><span class="arithmatex">\(R_3\)</span> = Se construye en el lugar A y la demanda es baja</p>
+<p><span class="arithmatex">\(R_4\)</span> = Se construye en el lugar B y la demanda es alta</p>
+<p><span class="arithmatex">\(R_5\)</span> = Se construye en el lugar B y la demanda es media</p>
+<p><span class="arithmatex">\(R_6\)</span> = Se construye en el lugar B y la demanda es baja</p>
+<p>Considerando esta información, se aplicó el Criterio del Valor Presente para determinar la mejor estrategia a seguir, de lo cual se obtuvo como resultado <span class="arithmatex">\(E[A_2] &gt; E[A_1]\)</span> que representa la selección de la alternativa <span class="arithmatex">\(A_2\)</span> , es decir, comprar la parcela para construir el hotel en B.</p>
+<p>Adicionalmente, se requiere construir la función de Utilidad correspondiente a la actitud del decisor frente al riesgo, para ello suponga que usted ha sido interrogado y sus respuestas han sido que es indiferente entre:</p>
+<p>a. Recibir 100 mil BsF con certeza o participar en una lotería equiprobable de ganar 60 mil BsF y perder 450 mil BsF.</p>
+<p>b. Recibir 60 mil BsF con certeza o participar en una lotería equiprobable de ganar 100 mil BsF y ganar 30 mil BsF.</p>
+<p>c. Recibir 80 mil BsF con certeza o participar en una lotería equiprobable de ganar 100 mil BsF y ganar 60 mil BsF.</p>
+<p>Suponga además que usted ha establecido, expresando las ganancias en BsF x <span class="arithmatex">\(10^3\)</span>, que <span class="arithmatex">\(U(-450) = -1\)</span> y <span class="arithmatex">\(U(60) = 2\)</span>.</p>
+<p>Se pide construir la función de Utilidad, y para cada uno de los resultados posibles, encuentre el valor de utilidad correspondiente, grafique la función y proyecte los resultados en la curva. Con base en los resultados obtenidos, encuentre la alternativa óptima según la curva de la función de utilidad.</p>
+<p>A partir de la información proporcionada se representan los premios u opciones de ganar en la lotería haciendo uso de un árbol de decisión, para lo cual se tiene:</p>
+<pre class="mermaid"><code>---
+  config:
+    theme: neutral
+---
+flowchart TB
+  A@{shape: text, label: "100"}
+  B@{shape: text, label: "60"}
+  C@{shape: text, label: "-450"}
+  D@{shape: text, label: "60"}
+  E@{shape: text, label: "100"}
+  F@{shape: text, label: "30"}
+  G@{shape: text, label: "80"}
+  H@{shape: text, label: "100"}
+  I@{shape: text, label: "60"}
+  subgraph " "
+  A ---|1/2| B &amp; C;
+  end
+  subgraph "  "
+  D ---|1/2| E &amp; F;
+  end
+  subgraph "  "
+  G ---|1/2| H &amp; I;
+  end</code></pre>
+<p>Realizando el cálculo de la función de utilidad para cada una de las opciones anteriores, se tiene:</p>
+<ul>
+<li>
+<p><strong>Opción A:</strong></p>
+<div class="arithmatex">\[\begin{aligned}
+U(100) &amp;= \frac{1}{2}U(-450) + \frac{1}{2}U(60)\\
+U(100) &amp;= \frac{1}{2}(-1) + \frac{1}{2}(2)\\ 
+&amp;= -0,5 + 1 = 0,5  
+\end{aligned}
+\]</div>
+</li>
+<li>
+<p><strong>Opción B:</strong></p>
+<div class="arithmatex">\[
+\begin{aligned}
+U(60) &amp;= \frac{1}{2}U(100) + \frac{1}{2}U(30)\\
+U(60) &amp;= \frac{1}{2}(0,5)+\frac{1}{2}U(30)\\
+1 &amp;= 0,25 + \frac{1}{2}U(30)\\
+0,75 &amp;= \frac{1}{2}U(30) \implies U(30)=1,50\\
+\end{aligned}
+\]</div>
+</li>
+<li>
+<p><strong>Opción C:</strong></p>
+<div class="arithmatex">\[
+\begin{aligned}
+U(80) &amp;= \frac{1}{2}U(60) + \frac{1}{2}U(100)\\
+U(80) &amp;= \frac{1}{2}(2) + \frac{1}{2}(0,5) \\
+U(80) &amp;= 1 + 0,25 = 1,25  
+\end{aligned}
+\]</div>
+</li>
+</ul>
+<!-- end list -->
+
+<ol>
+<li>
+<p><strong>En forma tabulada:</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">x</th>
+<th style="text-align: center;">U(x)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">-450</td>
+<td style="text-align: center;">-1</td>
+</tr>
+<tr>
+<td style="text-align: center;">30</td>
+<td style="text-align: center;">1,50</td>
+</tr>
+<tr>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">1,25</td>
+</tr>
+<tr>
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">0,5</td>
+</tr>
+<tr>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>En forma gráfica:</strong></p>
+</li>
+</ol>
+<p><img alt="Gráfico que muestra la relación entre el pago monetario en el eje horizontal y la utilidad total en el eje vertical. El gráfico presenta una línea negra que asciende en diagonal desde la esquina inferior izquierda hacia la superior derecha, ilustrando cómo varía la utilidad a medida que aumenta el pago. El eje horizontal está etiquetado con valores desde menos 600 hasta 200 en incrementos de 100, y el eje vertical está marcado desde menos 1.5 hasta 2.5 en incrementos de 0.5. El fondo es blanco y el tono general es analítico y neutral, centrado en la representación matemática de la utilidad. No hay texto adicional dentro de la imagen." src="../assets/F4U6P54A.svg" /></p>
+<p>De la función graficada se puede hallar la utilidad para el valor presente de cada resultado posible, utilizando la fórmula general de la recta unida por dos puntos representada por:</p>
+<div class="arithmatex">\[y - y_1 = \frac{y_2 - y_1}{x_2 - x_1}(x - x_1)\]</div>
+<p>Entonces, se tiene:</p>
+<ul>
+<li>
+<p><strong>Recta desde -450 hasta 30:</strong>
+    Donde <span class="arithmatex">\((x_1, y_1) = (-450, -1)\)</span> y <span class="arithmatex">\((x_2, y_2) = (30, \frac{3}{2})\)</span>, entonces sustituyendo se tiene:</p>
+<div class="arithmatex">\[y - (-1) = \frac{\frac{3}{2} - (-1)}{30 - (-450)}(x - (-450))\]</div>
+<div class="arithmatex">\[y+1=\dfrac{\frac{5}{2}}{480}(x+450) \to y=\frac{1}{192} x+ \frac{43}{32}\]</div>
+</li>
+<li>
+<p><strong>Recta desde 30 hasta 60:</strong>
+    Donde <span class="arithmatex">\((x_1, y_1) = (30, \frac{3}{2})\)</span> y <span class="arithmatex">\((x_2, y_2) = (60, 2)\)</span>, entonces:</p>
+<div class="arithmatex">\[y-\frac{3}{2}=\dfrac{2-\frac{3}{2}}{60-30} \to y=\frac{1}{60}x+1 \]</div>
+</li>
+<li>
+<p><strong>Recta desde 60 hasta 80:</strong>
+    Donde <span class="arithmatex">\((x_1, y_1) = (60, 2)\)</span> y <span class="arithmatex">\((x_2, y_2) = (80, \frac{5}{4})\)</span>, entonces:</p>
+<div class="arithmatex">\[y - 2 = \frac{\frac{5}{4} - 2}{80 - 60}(x - 60) \to y = -\frac{3}{80}x + \frac{17}{4}\]</div>
+</li>
+<li>
+<p><strong>Recta desde 80 hasta 100:</strong>
+    Donde <span class="arithmatex">\((x_1, y_1) = (80, \frac{5}{4})\)</span> y <span class="arithmatex">\((x_2, y_2) = (100, \frac{1}{2})\)</span>, entonces:
+    <span class="arithmatex">\(<span class="arithmatex">\(y - 1.25 = \frac{\frac{1}{2}- \frac{5}{4}}{100 - 80}(x - 80) \to y = -\frac{3}{80}x + \frac{17}{4}\)</span>\)</span></p>
+</li>
+</ul>
+<p>En consecuencia la función utilidad viene dada de la siguiente manera:</p>
+<div class="arithmatex">\[U(x) =
+\begin{cases}
+\frac{1}{192}x + \frac{43}{32} &amp; \text{si } -450 \le x &lt; 30 \\
+\frac{1}{60}x + 1 &amp; \text{si } 30 \le x &lt; 60 \\
+-\frac{3}{80}x + \frac{17}{4} &amp; \text{si } 60 \le x &lt; 100  \\
+\frac{1}{2} &amp; \text{si }  100 \le x
+\end{cases}\]</div>
+<p>Para determinar la estrategia óptima, según la función de utilidad, se calcula el Valor Esperado de la utilidad por alternativa, para lo cual se deben hallar los <span class="arithmatex">\(U(R_I)\)</span> del Valor Presente de cada resultado posible, obtenido anteriormente:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">RESULTADO</th>
+<th style="text-align: left;">VALOR PRESENTE (X)</th>
+<th style="text-align: left;">CÁLCULO U (X)</th>
+<th style="text-align: left;">U (X)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_1\)</span></td>
+<td style="text-align: left;">297,72</td>
+<td style="text-align: left;">y = 0.50</td>
+<td style="text-align: left;">0.50</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_2\)</span></td>
+<td style="text-align: left;">-42,51</td>
+<td style="text-align: left;">y = 1.12</td>
+<td style="text-align: left;">1.12</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_3\)</span></td>
+<td style="text-align: left;">-382,75</td>
+<td style="text-align: left;">y = -0.64</td>
+<td style="text-align: left;">-0.64</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_4\)</span></td>
+<td style="text-align: left;">401,71</td>
+<td style="text-align: left;">y = 0.50</td>
+<td style="text-align: left;">0.50</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_5\)</span></td>
+<td style="text-align: left;">61,47</td>
+<td style="text-align: left;">y = 1.94</td>
+<td style="text-align: left;">1.94</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_6\)</span></td>
+<td style="text-align: left;">-278,76</td>
+<td style="text-align: left;">y = -0.10</td>
+<td style="text-align: left;">-0.10</td>
+</tr>
+</tbody>
+</table>
+<p>Entonces:</p>
+<p><span class="arithmatex">\(\begin{aligned}E[U(A)] &amp;= 0.30 \cdot (0.50) + 0.50 \cdot (1.12) + 0.20 \cdot (-0.64)\\
+E[U(A)] &amp;= 0.15 + 0.56 - 0.13 = 0.58\end{aligned}\)</span></p>
+<p><span class="arithmatex">\(\begin{aligned}
+E[U(B)] &amp;= 0.30 \cdot (0.50) + 0.5 \cdot (1.94) + 0.2 \cdot (-0.10)\\
+E[U(B)] &amp;= 0.15 + 0.97 - 0.
+\end{aligned}\)</span></p>
+<p>Tomando en cuenta la actitud del decisor ante el riesgo, se tiene que <span class="arithmatex">\(E[U(B)] \gt E[U(A)]\)</span>, por lo cual se debe seleccionar la alternativa B, o sea, comprar la parcela para construir el hotel en B.</p>
+<hr />
+<h3 id="ejercicio-de-autoevaluacion">EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p>El planteamiento del presente ejercicio de autoevaluación es continuación del enunciado propuesto como ejercicio de autoevaluación en la <strong>Unidad 5</strong>, es por ello que para el desarrollo del mismo se considerarán los resultados obtenidos anteriormente. Se sugiere la resolución del problema en dicha unidad.</p>
+<p>Adicionalmente a la información obtenida anteriormente, se requiere construir la <strong>función de Utilidad</strong> correspondiente a la actitud del decisor frente al riesgo, para ello suponga que usted ha sido interrogado y sus respuestas han sido:</p>
+<p>a. Recibir 700 mil BsF con certeza o participar en una lotería equiprobable de ganar 1.000 mil BsF y perder 1.200 mil BsF.</p>
+<p>b. Recibir 800 mil BsF con certeza o participar en una lotería equiprobable de ganar 1.000 mil BsF y ganar 700 mil BsF.</p>
+<p>c. Recibir 700 mil BsF con certeza o participar en una lotería equiprobable de ganar 800 mil BsF y perder 800 mil BsF.</p>
+<p>Suponga además que usted ha establecido, expresando las ganancias en BsF x <span class="arithmatex">\(10^3\)</span>, que <span class="arithmatex">\(U(-1.200) = -1\)</span> y <span class="arithmatex">\(U(700) = 2\)</span>.</p>
+<hr />
+<h3 id="ejercicios-propuestos">EJERCICIOS PROPUESTOS</h3>
+<ol>
+<li>Con el objeto de contar con definiciones claras para el estudio de la unidad y partiendo de las lecturas realizadas, con la ayuda del diccionario, la bibliografía recomendada y/o realizando búsquedas en Internet, defina con sus propias palabras los conceptos más relevantes estudiados en esta unidad, como son <strong>teoría de la utilidad</strong> y <strong>función de utilidad</strong>.</li>
+<li>Especifique, haciendo uso de un mapa conceptual, las características que puede presentar el decisor para la determinación de su actitud ante el riesgo, con el objeto de facilitar la identificación de dicha actitud en un problema de decisión.</li>
+<li>Realice un gráfico en el cual se representen los pasos que se deben seguir para la utilización de la <strong>función de utilidad</strong> en el proceso de decisión considerando sus elementos y características, todo ello para complementar los conceptos manejados y definidos en la actividad 1 y 2.</li>
+<li>Intercambie los conceptos y ejemplos obtenidos en los puntos anteriores con su grupo de estudio, con el propósito de aclarar cualquier duda que pueda existir a partir de la retroalimentación.</li>
+<li>Considerando las especificaciones del trabajo práctico a resolver, identifique los elementos solicitados, tomando como base el ejemplo y el ejercicio de autoevaluación aquí presentados.</li>
+</ol>
+<p>Tome nota de las dudas que no haya podido resolver hasta el momento y consulte al asesor de su Centro Local.</p>
+<hr />
+<h3 id="respuesta-del-ejercicio-de-autoevaluacion">RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p>A partir de la información proporcionada se representan los premios u opciones de ganar en la lotería haciendo uso de un árbol de decisión, para lo cual se tiene:</p>
+<pre class="mermaid"><code>---
+config:
+  theme: neutral
+---
+flowchart TB
+%% nodos
+A@{shape: text, label: "700"}
+B@{shape: text, label: "1.000"}
+C@{shape: text, label: "-1.200"}
+D@{shape: text, label: "800"}
+E@{shape: text, label: "1.000"}
+F@{shape: text, label: "700"}
+G@{shape: text, label: "700"}
+H@{shape: text, label: "800"}
+I@{shape: text, label: "-800"}
+%% árbol de decisión
+subgraph "Opción C"
+G --1/2--&gt; H &amp; I
+end
+
+subgraph "Opción B"
+D --1/2--&gt; E &amp; F
+end
+subgraph "Opción A"
+A --1/2--&gt; B &amp; C
+end</code></pre>
+<p>Realizando el cálculo de la función de utilidad para cada una de las opciones anteriores, se tiene:</p>
+<p><strong>Opción A</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+U(700) &amp;= \frac{U(-1.200) + U(1.000)}{2}\\
+2 &amp;= \frac{-1 + U(1.000)}{2}\\
+4 &amp;= -1 + U(1.000)\\
+U(1.000) &amp;= 5
+\end{aligned}\)</span></p>
+<p><strong>Opción B</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+  U(800) &amp;= \frac{U(700) + U(1.000)}{2}\\
+  U(800) &amp;=  \frac{2 + 5}{2}\\
+  U(800) &amp;= 3,5
+  \end{aligned}\)</span></p>
+<p><strong>Opción C</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+  U(700) &amp;= \frac{U(-800) + U(800)}{2}\\
+  2 &amp;= \frac{U(-800) + 3,5}{2}\\
+  4 &amp;= U(-800) + 3,5\\
+  U(-800) &amp;= 0,5
+\end{aligned}\)</span></p>
+<p>Estos resultados pueden ser tabulados como sigue:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">x</th>
+<th style="text-align: left;">U(x)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">-1.200</td>
+<td style="text-align: left;">-1</td>
+</tr>
+<tr>
+<td style="text-align: left;">-800</td>
+<td style="text-align: left;">0,5</td>
+</tr>
+<tr>
+<td style="text-align: left;">700</td>
+<td style="text-align: left;">2</td>
+</tr>
+<tr>
+<td style="text-align: left;">800</td>
+<td style="text-align: left;">3,5</td>
+</tr>
+<tr>
+<td style="text-align: left;">1.000</td>
+<td style="text-align: left;">5</td>
+</tr>
+</tbody>
+</table>
+<p>Estos datos se representan de forma gráfica como se muestra a continuación:</p>
+<p><img alt="alt text" src="../assets/F2U6P58A.svg" /></p>
+<p>De la función graficada se puede hallar la utilidad para el VP de cada resultado utilizando la fórmula general de la recta unida por dos puntos representada por:</p>
+<div class="arithmatex">\[y - y_1 = \frac{y_2 - y_1}{x_2 - x_1}(x - x_1)\]</div>
+<p>Entonces, se tiene:</p>
+<p><strong>Recta desde -1.200 hasta -800</strong>
+Donde <span class="arithmatex">\((x_1, y_1) = (-1.200, -1)\)</span> y <span class="arithmatex">\((x_2, y_2) = (-800, ½)\)</span>, entonces sustituyendo se tiene:</p>
+<div class="arithmatex">\[y - (-1) = \frac{½ - (-1)}{-800 - (-1.200)}(x - (-1.200))\]</div>
+<div class="arithmatex">\[y + 1 = \frac{\frac{3}{2}}{400}(x + 1.200)\]</div>
+<div class="arithmatex">\[y + 1 = \frac{3}{800}(x + 1.200)\]</div>
+<div class="arithmatex">\[y = \frac{3}{800}x + \frac{7}{2}\]</div>
+<p><strong>Recta desde -800 hasta 700</strong>
+Donde <span class="arithmatex">\((x_1, y_1) = (-800, \frac{1}{2})\)</span> y <span class="arithmatex">\((x_2, y_2) = (700, 2)\)</span>, entonces:</p>
+<div class="arithmatex">\[y - \frac{1}{2} = \frac{2- \frac{2}{2}}{700 -(-800)}(x - (-800))\]</div>
+<div class="arithmatex">\[y = \frac{\frac{3}{2}}{1.500}(x + 800)+\frac{1}{2}\]</div>
+<div class="arithmatex">\[y = \frac{1}{1.000}x + \frac{39}{30}\]</div>
+<p><strong>Recta desde 700 hasta 800</strong>
+Donde <span class="arithmatex">\((x_1, y_1) = (700, 2)\)</span> y <span class="arithmatex">\((x_2, y_2) = (800, \frac{7}{2})\)</span>, entonces:</p>
+<div class="arithmatex">\[y - 2 = \frac{\frac{7}{2} - 2}{800 - 700}(x - 700)+2\]</div>
+<div class="arithmatex">\[y = \frac{\frac{3}{2}}{100}(x - 700)+2\]</div>
+<div class="arithmatex">\[y = \frac{3}{200}x - \frac{17}{2}\]</div>
+<p><strong>Recta desde 800 hasta 1.000</strong>
+Donde <span class="arithmatex">\((x_1, y_1) = (800, \frac{7}{2})\)</span> y <span class="arithmatex">\((x_2, y_2) = (1.000, 5)\)</span>, entonces:</p>
+<div class="arithmatex">\[y - \frac{7}{2} = \frac{5 - \frac{7}{2}}{1.000 - 800}(x - 800)\]</div>
+<div class="arithmatex">\[y = \frac{\frac{3}{2}}{200}(x - 800) + \frac{7}{2}\]</div>
+<div class="arithmatex">\[y = \frac{3}{400}x - \frac{5}{2}\]</div>
+<p>En consecuencia, la función utilidad viene dada de la siguiente manera:</p>
+<div class="arithmatex">\[U(X)=
+\begin{cases}
+\frac{3}{800}x + \frac{7}{2} &amp; \text{Si } -1.200 \leq x &lt; -800 \\
+\frac{1}{1.000}x + \frac{39}{30} &amp; \text{Si } -800 \leq x &lt; 700 \\
+\frac{3}{200}x - \frac{17}{2} &amp; \text{Si } 700 \leq x &lt; 800 \\
+\frac{3}{400}x - \frac{5}{2} &amp; \text{Si } 800 \leq x \leq 1.000\\
+2 &amp; \text{Si }   1.000 \leq x
+\end{cases}\]</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.footnote.tooltips"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../javascripts/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

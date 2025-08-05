@@ -1,0 +1,1646 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://teoriadedecision.github.io/guia-instruccional/UNIDAD8/">
+      
+      
+        <link rel="prev" href="../UNIDAD6/">
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Unidad 8 - Teoría de Decisión Guía Instruccional</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unidad-8" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-header__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Teoría de Decisión Guía Instruccional
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Unidad 8
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-nav__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Teoría de Decisión Guía Instruccional
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Inicio
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Contenidos
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Contenidos
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CUBIERTA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cubierta
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CONTRAPORTADA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contraportada
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PORTADILLA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Portadilla
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INDICE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Indice
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INTRODUCCION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introducción
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PAUTAS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Pautas de Estudio de La guía Instruccional
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ICONOS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Iconos empleados en la guía
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo I
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 1
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOII/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo II
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 5
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 6
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Unidad 8
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 8
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#el-valor-de-la-informacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EL VALOR DE LA INFORMACIÓN
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="EL VALOR DE LA INFORMACIÓN">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introducción
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 8
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sinopsis-del-contenido" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sinopsis del contenido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 8
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ampliacion-de-conocimientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      AMPLIACIÓN DE CONOCIMIENTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#el-valor-de-la-informacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EL VALOR DE LA INFORMACIÓN
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="EL VALOR DE LA INFORMACIÓN">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introducción
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 8
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sinopsis-del-contenido" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sinopsis del contenido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 8
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ampliacion-de-conocimientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      AMPLIACIÓN DE CONOCIMIENTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unidad-8">UNIDAD 8</h1>
+<h2 id="el-valor-de-la-informacion">EL VALOR DE LA INFORMACIÓN</h2>
+<h3 id="introduccion">Introducción</h3>
+<p>Se puede decir que la información con la cual se cuenta al momento de tomar una decisión puede conducir al éxito o al fracaso a futuro del proyecto a emprender, considerando el resultado de la decisión, ya sea correcta o errónea, tomada a partir del conjunto de alternativas presentes y de las preferencias del decisor. En este sentido, se resalta la actuación del decisor en este proceso de elección, donde debe tomar en cuenta criterios enfocados en obtener resultados cualitativos y/o cuantitativos que le permitan además, establecer un orden de preferencias orientados a la búsqueda de una decisión óptima, con base en la intuición y el razonamiento. De acuerdo con lo anterior y con el estudio de esta unidad, la cual forma parte de los contenidos desarrollados en el trabajo práctico de la asignatura, el estudiante podrá determinar la conveniencia o no de obtener información adicional para solucionar un problema de decisión de forma óptima basándose en el <strong>Valor Esperado de la Información Perfecta</strong>, dada una situación de decisión bajo un estado de conocimiento.</p>
+<h3 id="objetivo-unidad-8">OBJETIVO UNIDAD 8</h3>
+<p>Justificar la conveniencia o no, de adquirir información adicional basándose en el <strong>Valor Esperado de la Información Perfecta</strong>, dada una situación de decisión bajo un estado de conocimiento.</p>
+<hr />
+<h3 id="sinopsis-del-contenido">Sinopsis del contenido</h3>
+<ul>
+<li>Pronosticador perfecto</li>
+<li>Valor esperado de la información perfecta</li>
+<li>Análisis a posteriori y valor de la información adicional</li>
+<li>El valor de la información y la actitud ante el riesgo del decisor</li>
+<li>El valor de la información y la pérdida de oportunidad</li>
+</ul>
+<h3 id="instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-8">Instrucciones y recomendaciones para el estudio del contenido de la Unidad 8</h3>
+<p>8.1 Estudie en el <strong>Texto UNA Teoría de Decisiones</strong> la <strong>Unidad 9 El valor de la información</strong>, con el propósito de conocer el contenido relacionado con la unidad.
+8.2 Identifique los conceptos más importantes utilizados en el contenido de la unidad para facilitar su aplicación en la resolución de los ejercicios propuestos.
+8.3 Realice el ejercicio de autoevaluación que se encuentra al final de la unidad para verificar los conocimientos adquiridos con el estudio de los contenidos definidos y realice la retroalimentación correspondiente, ya sea con su grupo de trabajo o con el asesor de la asignatura.
+8.4 Estudie en el texto de <strong>Selección de Lecturas UNA</strong>, la <strong>lectura 8.1 Valor esperado de la información perfecta (VEIP)</strong> y la <strong>lectura 8.2 Análisis a posteriori</strong> para identificar conceptos que sirvan como complemento a los identificados en 8.2.</p>
+<hr />
+<h3 id="para-recordar">PARA RECORDAR</h3>
+<p><strong>Pronosticador perfecto</strong>: El pronóstico es un proceso incierto que predice sobre un evento probable que ocurrirá en el futuro considerando datos del pasado. Este proceso es realizado con el objeto de ayudar en la toma de decisiones, en donde la incertidumbre en la exactitud del pronóstico es tan importante como el resultado predicho por el mismo. Se debe resaltar que un pronosticador perfecto o clarividente podría seleccionar por anticipado el curso de acción óptimo correspondiente a cada evento pronosticado.</p>
+<p>Se puede decir entonces que en el proceso de toma de decisión se puede hacer uso de información o pronóstico obtenido a partir de la percepción o conocimiento previo sobre los resultados de una situación que ocurre en el momento o a futuro, la cual es proporcionada por el pronosticador perfecto o clarividente, el cual posee cierto nivel de conocimiento o experiencia sobre el tema en estudio que le permite reflexionar sobre cierto fenómeno o resultado, ya sea a partir del planteamiento de ciertas hipótesis preestablecidas donde se indican los resultados que se esperan obtener o bien de manera inesperada o accidental. Todo ello se considera como fundamento del aporte dado por esta persona en la búsqueda de la solución.</p>
+<p>Por otro lado, se debe considerar que un pronóstico perfecto suele ser imposible, siendo por ello fundamental revisar y actualizar continuamente los pronósticos con base en los datos más recientes. En este sentido, el pronosticador perfecto apoya la toma de decisiones al proporcionar información al decisor relacionada a las consecuencias previstas de un conjunto de alternativas. Dicha información será recopilada considerando los estados de la naturaleza relacionados directamente a este proceso.</p>
+<p><strong>Ejemplo</strong>: Un pronosticador perfecto puede proporcionar información que le permita al personal de producción y operaciones tomar decisiones periódicas que comprenden la selección de procesos, la planeación de las capacidades y la distribución de las instalaciones, así como para tomar decisiones continuas acerca de la planeación de la producción, la programación y el inventario.</p>
+<hr />
+<p><strong>Valor esperado de la información perfecta</strong>: El <strong>Valor Esperado de la Información Perfecta (VEIP)</strong> se mide contando con el supuesto de que se elegirá la acción óptima, dada la información disponible, es decir, la acción que tenga mayor valor monetario esperado, <strong>Beneficio Esperado de la Información a priori o BEIAP</strong>. De acuerdo con ello, el VEIP puede considerarse como una medida general del impacto económico de la incertidumbre en el problema de decisión o como un indicador del valor máximo que convendría pagar por conseguir información adicional, de un pronosticador perfecto o clarividente, antes de actuar.</p>
+<p>El VEIP también da una medida de las oportunidades perdidas; si es grande, es una señal para quien toma la decisión de buscar otra alternativa que no se haya considerado hasta el momento. Por otro lado, el VEIP es la diferencia entre el <strong>beneficio neto</strong> o <strong>utilidad neta esperada con información perfecta (bajo incertidumbre) o BEIP</strong> y el BEIAP, y refleja un aumento a partir de un mecanismo de predicción perfecto.</p>
+<div class="arithmatex">\[VEIP = BEIP - BEIAP\]</div>
+<p>El VEIP coincide con el costo de oportunidad esperado de la acción óptima sin pronosticador, lo cual es lógico, debido a que el pronosticador perfecto debe reducir a cero el costo de oportunidad que existe bajo condiciones de incertidumbre. Se debe resaltar que el BEIP, máxima utilidad que podría resultar si no existiera incertidumbre acerca del estado de la naturaleza, se obtiene ponderando la utilidad correspondiente a cada curso de acción óptimo por la probabilidad de ocurrencia de cada evento. En este cálculo se supone que cada estado existe en proporción de su probabilidad de ocurrencia y siempre es escogida la mejor acción bajo un estado dado.</p>
+<p><strong>Ejemplo</strong>: Tomando el ejemplo dado anteriormente (en la <strong>Unidad VII</strong>), una empresa ha invertido 10.000 BsF en el prototipo de un sistema computarizado, para lo cual debe decidir si lo utiliza de forma nacional o regional, o por el contrario no lo utiliza. De acuerdo con ello, los analistas de mercado consideran que los niveles de aceptación estarían enmarcados entre pobre, moderada, buena y alta, cada una de ellas con una probabilidad de ocurrencia asociada de 0,3, 0,1, 0,4 y 0,2. Por otro lado, los analistas calculan las utilidades de tres años, sin considerar los impuestos asociados, en valor presente de acuerdo con lo siguiente:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Curso de acción</th>
+<th style="text-align: left;"><span class="arithmatex">\(\theta_1\)</span> (Baja)</th>
+<th style="text-align: left;"><span class="arithmatex">\(\theta_2\)</span> (Moderada)</th>
+<th style="text-align: left;"><span class="arithmatex">\(\theta_3\)</span> (Buena)</th>
+<th style="text-align: left;"><span class="arithmatex">\(\theta_4\)</span> (Alta)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">A: No utilizar</td>
+<td style="text-align: left;">-10</td>
+<td style="text-align: left;">-10</td>
+<td style="text-align: left;">-10</td>
+<td style="text-align: left;">-10</td>
+</tr>
+<tr>
+<td style="text-align: left;">B: Utilizar regional</td>
+<td style="text-align: left;">-18</td>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">31</td>
+<td style="text-align: left;">65</td>
+</tr>
+<tr>
+<td style="text-align: left;">C: Utilizar nacional</td>
+<td style="text-align: left;">-81</td>
+<td style="text-align: left;">-25</td>
+<td style="text-align: left;">76</td>
+<td style="text-align: left;">180</td>
+</tr>
+</tbody>
+</table>
+<p>(Las cantidades aparecen expresadas en BsF x <span class="arithmatex">\(10^3\)</span>)</p>
+<p>Para identificar la mejor opción a tomar por parte de la empresa, se realiza el cálculo del valor monetario esperado o <strong>beneficio esperado de la información a priori</strong>, de todos los cursos de acción propuestos. De acuerdo a ello, se tiene:</p>
+<p><span class="arithmatex">\(BEIAP = E(A) = (-10) \cdot (0,3) + (-10) \cdot (0,1) + (-10) \cdot (0,4) + (-10) \cdot (0,2) = -10\)</span></p>
+<p><span class="arithmatex">\(BEIAP = E(B) = (-18) \cdot (0,3) + (8) \cdot (0,1) + (31) \cdot (0,4) + (65) \cdot (0,2) = 20,8\)</span></p>
+<p><span class="arithmatex">\(BEIAP = E(C) = (-81) \cdot (0,3) + (-25) \cdot (0,1) + (76) \cdot (0,4) + (180) \cdot (0,2) = 39,6\)</span></p>
+<p>A partir de estos cálculos se dice que el <strong>BEIAP = 39,6</strong> o el <span class="arithmatex">\(E(C)\)</span> es la mejor opción, en otras palabras, la mejor opción es utilizar el prototipo del sistema computarizado de forma nacional.</p>
+<hr />
+<p>Para realizar el cálculo del VEIP, se debe determinar la utilidad esperada con información perfecta (bajo incertidumbre) o UEIP considerando el mejor curso de acción en cada estado, ponderado como se muestra a continuación:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Estados de la naturaleza</th>
+<th style="text-align: left;">Mejor acción y utilidad</th>
+<th style="text-align: left;">Probabilidad de ocurrencia asociada</th>
+<th style="text-align: left;">Utilidad esperada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(\theta_1\)</span> (Baja)</td>
+<td style="text-align: left;">A = -10</td>
+<td style="text-align: left;">0,3</td>
+<td style="text-align: left;">-3</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(\theta_2\)</span> (Moderada)</td>
+<td style="text-align: left;">B = 8</td>
+<td style="text-align: left;">0,1</td>
+<td style="text-align: left;">0,8</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(\theta_3\)</span> (Buena)</td>
+<td style="text-align: left;">C = 76</td>
+<td style="text-align: left;">0,4</td>
+<td style="text-align: left;">30,4</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(\theta_4\)</span> (Alta)</td>
+<td style="text-align: left;">C = 180</td>
+<td style="text-align: left;">0,2</td>
+<td style="text-align: left;">36</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>BEIP</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><strong>67,2</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Sustituyendo los valores, se tiene:</p>
+<p><span class="arithmatex">\(VEIP = BEIP - BEIAP\)</span></p>
+<p><span class="arithmatex">\(VEIP = 67,2 - 39,6\)</span></p>
+<p><span class="arithmatex">\(VEIP = 27,6\)</span></p>
+<p>De acuerdo a este resultado se dice que la empresa puede realizar un gasto máximo de 27.600 BsF en estudios con el objeto de incrementar la probabilidad de obtener un resultado positivo.</p>
+<hr />
+<p><strong>Árbol del clarividente</strong>: Una vez identificados los elementos de un problema de decisión que incluyen las alternativas (A), estados de la naturaleza (E), resultados (R), probabilidades a priori y el beneficio neto correspondiente a cada alternativa y a cada estado, se estructura en forma de árbol de decisión con el objeto de representar en forma secuencial la relación que existe entre cada condición y el grupo de acciones permisibles asociado con ella.</p>
+<p>Adicionalmente se construye el árbol del clarividente para evaluar el BEIAP, considerando el VEIP obtenido a partir de los elementos de decisión identificados en el problema. Para ello, se intercambian en el árbol de decisión original los nodos de decisión por nodos de incertidumbre, de modo tal que cada decisión se toma una vez que se conoce el estado a ocurrir.</p>
+<p>En el árbol del clarividente, se resta el valor <span class="arithmatex">\(K\)</span> (incógnita) a cada nodo terminal o beneficio/utilidad neta con el objeto de evaluar el beneficio neto esperado correspondiente al árbol. Posteriormente, se iguala el valor esperado del beneficio/utilidad con la información a priori de la mejor alternativa con el beneficio/utilidad del árbol del clarividente en construcción para obtener el valor <span class="arithmatex">\(K\)</span>.</p>
+<p>El valor <span class="arithmatex">\(K\)</span> representa un incremento en el beneficio esperado y es la cantidad que se estaría dispuesto a pagar al pronosticador perfecto/clarividente por la información que pueda proporcionar para la selección de la mejor alternativa.</p>
+<p><strong>Ejemplo</strong>: Considerando el ejemplo dado anteriormente, se tomará el <span class="arithmatex">\(BEIAP = 39,6\)</span> o <span class="arithmatex">\(E(C)\)</span> como mejor opción y el <span class="arithmatex">\(VEIP = 27,6\)</span> para la construcción del árbol del clarividente con el propósito de determinar el valor <span class="arithmatex">\(K\)</span> como resultado de haber tenido conocimiento de la información perfecta.</p>
+<p>Se debe resaltar que, en este caso, el árbol de decisión debe incluir dentro de su estructura la función utilidad y el Valor Esperado de la utilidad obtenida para cada alternativa o <span class="arithmatex">\(U(R_i)\)</span>. Sin embargo, se debe resaltar que el VEIP se puede determinar a partir de un análisis a posteriori, sin que sea necesario considerar la función de utilidad. De acuerdo con ello, en este ejemplo se suponen ciertos valores para los <span class="arithmatex">\(U(R_i)\)</span> por lo que al construir el árbol del clarividente se resta el valor <span class="arithmatex">\(K\)</span> a cada uno de ellos como se muestra a continuación:</p>
+<p>[F1U8P66A]</p>
+<pre class="mermaid"><code>---
+config:
+  theme: neutral
+---
+flowchart TB
+
+%% nodos de Decisión
+  A@{shape:rect, label: "67,2"}
+  Q@{shape:rect, label: "39,6"}
+%% nodos de incertidumbre 
+  B@{shape: junction}
+  C@{shape: junction}
+  D@{shape: junction}
+  R@{shape: junction}
+  S@{shape: junction}
+  T@{shape: junction}
+%% nodos terminales
+  E@{shape: sm-circ}
+  F@{shape: sm-circ}
+  G@{shape: sm-circ}
+  H@{shape: sm-circ}
+  I@{shape: sm-circ}
+  J@{shape: sm-circ}
+  K@{shape: sm-circ}
+  L@{shape: sm-circ}
+  M@{shape: sm-circ}
+  N@{shape: sm-circ}
+  O@{shape: sm-circ}
+  P@{shape: sm-circ}
+%% nodos del árbol de decisión
+  U@{shape: sm-circ}
+  V@{shape: sm-circ}
+  W@{shape: sm-circ}
+  X@{shape: sm-circ}
+  Y@{shape: sm-circ}
+  Z@{shape: sm-circ}
+  AA@{shape: sm-circ}
+  AB@{shape: sm-circ}
+  AC@{shape: sm-circ}
+  AD@{shape: sm-circ}
+  AE@{shape: sm-circ}
+  AF@{shape: sm-circ}
+%% nodos anotaciones textuales
+  text1@{shape:"text", label: "U(16)"}
+  text2@{shape:text, label: "U(21,3)"}
+  text3@{shape:text, label: "U(36,3)"}
+  text4@{shape:text, label: "U(-10)"}
+  text5@{shape:text, label: "U(9)"}
+  text6@{shape:text, label: "U(18,9)"}
+  text7@{shape:text, label: "U(26)"}
+  text8@{shape:text, label: "U(29,7)"}
+  text9@{shape:text, label: "U(-21)"}
+  text10@{shape:text, label: "U(13,5)"}
+  text11@{shape:text, label: "U(31)"}
+  text12@{shape:text, label: "U(39,7)"}
+%% nodos del árbol de decisión
+  text13@{shape:text, label: "U(16 - K)"}
+  text14@{shape:text, label: "U(21,3 - K)"}
+  text15@{shape:text, label: "U(36,3 - K)"}
+  text16@{shape:text, label: "U(-10 - K)"}
+  text17@{shape:text, label: "U(9 - K)"}
+  text18@{shape:text, label: "U(18,9 - K)"}
+  text19@{shape:text, label: "U(26 - K)"}
+  text20@{shape:text, label: "U(29,7 - K)"}
+  text21@{shape:text, label: "U(-21 - K)"}
+  text22@{shape:text, label: "U(13,5 - K)"}
+  text23@{shape:text, label: "U(31 - K)"}
+  text24@{shape:text, label: "U(39,7 - K)"}
+%% Árbol del clarividente
+  subgraph "Árbol del Clarividente"
+  direction LR
+    A --A--&gt; B
+    A --B--&gt; C 
+    A --C--&gt; D
+    B --$$\theta_1$$--&gt; E
+    B --$$\theta_2$$--&gt; F 
+    B --$$\theta_3$$--&gt; G
+    B --$$\theta_4$$--&gt; H
+    C --$$\theta_1$$--&gt; I
+    C --$$\theta_2$$--&gt; J
+    C --$$\theta_3$$--&gt; K
+    C --$$\theta_4$$--&gt; L
+    D --$$\theta_1$$--&gt; M
+    D --$$\theta_2$$--&gt; N
+    D --$$\theta_3$$--&gt; O
+    D --$$\theta_4$$--&gt; P
+    E ~~~ text13
+    F ~~~ text14
+    G ~~~ text15
+    H ~~~ text16
+    I ~~~ text17
+    J ~~~ text18
+    K ~~~ text19
+    L ~~~ text20
+    M ~~~ text21
+    N ~~~ text22
+    O ~~~ text23
+    P ~~~ text24
+  end
+%% Árbol de decisión
+  subgraph "Árbol de decisión"
+  direction LR
+    Q --A--&gt; R
+    Q --B--&gt; S
+    Q --C--&gt; T 
+    R --$$\theta_1$$--&gt; U
+    R --$$\theta_2$$--&gt; V 
+    R --$$\theta_3$$--&gt; W
+    R --$$\theta_4$$--&gt; X
+    S --$$\theta_1$$--&gt; Y
+    S --$$\theta_2$$--&gt; Z 
+    S --$$\theta_3$$--&gt; AA
+    S --$$\theta_4$$--&gt; AB
+    T --$$\theta_1$$--&gt; AC
+    T --$$\theta_2$$--&gt; AD 
+    T --$$\theta_3$$--&gt; AE
+    T --$$\theta_4$$--&gt; AF
+    U ~~~ text1
+    V ~~~ text2
+    W ~~~ text3
+    X ~~~ text4
+    Y ~~~ text5
+    Z ~~~ text6
+    AA ~~~ text7
+    AB ~~~ text8
+    AC ~~~ text9
+    AD ~~~ text10
+    AE ~~~ text11
+    AF ~~~ text12
+  end
+  classDef text, stroke-width:0px;
+  class text1,text2,text3,text4,text5,text6,text7,text8,text9,text10,text11,text12,text13,text14,text15,text16,text17,text18,text19,text20,text21,text22,text23,text24 text;
+</code></pre>
+<p>Una vez evaluado el beneficio esperado en el árbol del clarividente, se realiza la igualación del valor esperado del beneficio/utilidad con la información a priori de la mejor alternativa con el beneficio/utilidad del árbol del clarividente para obtener el valor <span class="arithmatex">\(K\)</span>, para lo cual se tiene que:</p>
+<p><span class="arithmatex">\(67,2 - K = 39,6\)</span>, despejando el valor <span class="arithmatex">\(K\)</span> se tiene que <span class="arithmatex">\(K = 27,6\)</span>,</p>
+<p>cuyo valor coincide con el VEIP obtenido inicialmente, empleando la formula:</p>
+<div class="arithmatex">\[VEIP = BEIP - BEIAP\]</div>
+<hr />
+<p><strong>Análisis a posteriori y valor de la información adicional</strong>: El valor de la información se mide por el grado de posibilidades en que la información facilita el proceso y aumenta la toma de decisión correcta. Es por ello que se puede, implícitamente, en la palabra <strong>valor de la información</strong>, incluir la información adicional o hacer referencia a su <strong>valor incremental</strong>.</p>
+<p>Generalmente los criterios de decisión se basan en la información que el decisor tiene sobre la ocurrencia de los estados de naturaleza. No obstante, en muchos casos se hace necesario obtener información adicional para la toma de decisiones, lo cual facilita y determina el valor de esa información, es decir, cuánto es conveniente pagar por obtener esa información adicional. Se debe resaltar que la información adicional no siempre es perfecta y muchas veces presenta un margen de error, originando mejoras en la probabilidad obtenida de la ocurrencia de un determinado estado de la naturaleza y ayuda al decisor a escoger la mejor opción.</p>
+<p>De lo anterior, se realiza, de acuerdo a la situación de decisión, el cálculo del valor de la información con la siguiente fórmula:</p>
+<div class="arithmatex">\[\text{Valor = Beneficio de la información - Costo\ de la información}\]</div>
+<p>Adicionalmente, el decisor debe evaluar los costos y beneficios asociados a la información haciendo uso de diferentes criterios entre los que se incluyen el juicio, el valor presente y bayesiano. Si se aplica el último criterio se debe hacer referencia a tres tipos de análisis dentro del mismo, que incluye:</p>
+<ul>
+<li><strong>Análisis a priori</strong>: la toma de decisión se basa en información existente, se consideran principalmente los aspectos cuantitativos relacionados al problema, los cuales son representados en un árbol de decisión.</li>
+<li><strong>Análisis ante-posterior</strong>: en donde se evalúa la información adicional relacionada al problema de decisión.</li>
+<li><strong>Análisis a posteriori</strong>: en el cual se evalúan las decisiones revisando la decisión después de que se ha obtenido información adicional. Este análisis difiere de los análisis a priori ya que se consideran posibles cambios en las probabilidades ramificadas y/o las consecuencias debido a medidas de reducción del riesgo, medidas de mitigación del riesgo y la información adicional de la que se disponga. Un análisis de decisión a posteriori puede emplearse para evaluar diferentes actividades adicionales que afectan al riesgo total.</li>
+</ul>
+<p><strong>Ejemplo</strong>: El gerente de planeación de una empresa debe escoger el precio de un nuevo producto, considerando las siguientes alternativas:</p>
+<p><span class="arithmatex">\(A_1\)</span>: Precio unitario de 125 BsF</p>
+<p><span class="arithmatex">\(A_2\)</span>: Precio unitario de 100 BsF</p>
+<p><span class="arithmatex">\(A_3\)</span>: Precio unitario de 75 BsF</p>
+<hr />
+<p>Se debe resaltar que el precio propuesto en cada alternativa va a depender del nivel de demanda para el producto, ya sea baja, media o alta, de acuerdo con las utilidades que se muestran a continuación:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Alternativas</th>
+<th style="text-align: left;"><span class="arithmatex">\(\theta_1\)</span> (Demanda Baja) P(<span class="arithmatex">\(\theta_1\)</span>)=0,6</th>
+<th style="text-align: left;"><span class="arithmatex">\(\theta_2\)</span> (Demanda Media) P(<span class="arithmatex">\(\theta_2\)</span>)=0,3</th>
+<th style="text-align: left;"><span class="arithmatex">\(\theta_3\)</span> (Demanda Alta) P(<span class="arithmatex">\(\theta_3\)</span>)=0,1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(A_1\)</span>: Precio 125 BsF</td>
+<td style="text-align: left;">1.000</td>
+<td style="text-align: left;">500</td>
+<td style="text-align: left;">-500</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(A_2\)</span>: Precio 100 BsF</td>
+<td style="text-align: left;">500</td>
+<td style="text-align: left;">1.000</td>
+<td style="text-align: left;">-250</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(A_3\)</span>: Precio 75 BsF</td>
+<td style="text-align: left;">-500</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">800</td>
+</tr>
+</tbody>
+</table>
+<p>Con esta información, el decisor puede evaluar las diferentes alternativas a partir del análisis a posteriori de cada una de ellas, por lo que pide a varios consultores que presenten un proyecto de investigación basado en las necesidades de la empresa, cotizando el costo de la misma. El decisor entonces comparará el valor esperado de la decisión con dicho costo. Por otro lado, si el investigador indica qué estado de naturaleza ocurrirá o qué pronostica la demanda actual, entonces, el decisor puede simplemente decidir la estrategia de precio a elegir.</p>
+<hr />
+<p><strong>El valor de la información y la actitud ante el riesgo del decisor</strong>: Cuando se realiza la evaluación de un riesgo hay que considerar la incertidumbre involucrada que con frecuencia puede complicar las decisiones. Esto se refleja cuando el decisor se enfrenta con el dilema de actuar de inmediato, basándose en la información con la que cuenta actualmente, que puede resultar incierta, o esperar para obtener más información con el objeto de tomar mejores decisiones y con mayor documentación. Si se procede con la primera opción, actuar de inmediato y la información es correcta, entonces se podrá, en cierta medida, controlar la situación y evitar mayores daños; por el contrario, si la información no fuera correcta se podrá desperdiciar el dinero.</p>
+<p>Se debe considerar que con el análisis del valor de la información se evalúa el beneficio de obtener información adicional para reducir la incertidumbre en la toma de decisiones. De igual manera, se analiza la influencia de las variables inciertas con el cálculo de beneficios netos adicionales al reducir o eliminar la incertidumbre. Con este análisis también se identifica la mejor estrategia para obtener información que brinde el mayor beneficio neto al decisor.</p>
+<p>De acuerdo a lo anterior, se puede decir que cuando el decisor posee información sobre los estados de la naturaleza puede asignarle a la ocurrencia de cada estado alguna estimación subjetiva de probabilidad y determinar el beneficio esperado asociado a cada estado.</p>
+<p><strong>Ejemplo</strong>: El gerente de planeación de una empresa debe decidir si se construye o no un muro de contención para un río, a orillas del cual se encuentra una ciudad, considerando dos escenarios o estados de la naturaleza posibles: el río puede crecer más allá de la altura del muro, o no lo hace.</p>
+<hr />
+<p><strong>El valor de la información y la pérdida de oportunidad</strong>: El <strong>valor de la información perfecta</strong> es equivalente a la <strong>pérdida de oportunidad</strong> asociada con la estrategia bajo condiciones de incertidumbre que se utilice, o también, es el <strong>costo de la incertidumbre</strong>. El enfoque dado a la pérdida de oportunidad o arrepentimiento asociado con la alternativa de decisión, no es puramente optimista ni puramente conservador ya que combina los mínimos valores de arrepentimientos máximos (enfoque minimax). Se puede decir que la información en relación con la pérdida de oportunidad, comparando el resultado de una decisión con respecto a sus alternativas, es un componente importante en el proceso de toma de decisiones, si se considera que los resultados de las decisiones son comparados a los resultados que se hubieran obtenidos si se hubiera tomado una decisión diferente.</p>
+<p><strong>Ejemplo</strong>: Como parte del proceso de toma de decisión, el decisor puede considerar o contar con información relacionada a cada una de las alternativas definidas y los costos asociados a estas, ya sean ganancias o pérdidas. Cuando el decisor se decide por una alternativa que resulte en pérdida, partiendo de la información con la cual cuenta, se sentirá más arrepentido ante la pérdida de oportunidad que representa tomar otra alternativa que genere ganancias, en comparación a otro decisor que no tenga información al respecto.</p>
+<hr />
+<h3 id="ampliacion-de-conocimientos">AMPLIACIÓN DE CONOCIMIENTOS</h3>
+<p>Para complementar la información utilizada hasta el momento y ampliar sus conocimientos, solicite en la <strong>Sala de Recursos Múltiples/Biblioteca</strong> de su Centro Local el libro <strong>Investigación de Operaciones: El arte de la toma de decisiones</strong>. Año de publicación: 1996, 1ª Edición. Autores: K. Mathur y D. Solow. Editorial: Prentice Hall. En este libro consulte el <strong>Capítulo 11 Análisis de Decisiones</strong>, específicamente los puntos <strong>11.2</strong> y <strong>11.3</strong> relacionados al <strong>valor esperado de la información perfecta (pág. 579)</strong> y <strong>valor esperado de la información de muestra (pág. 581)</strong>.</p>
+<hr />
+<h3 id="consulta-en-la-web">CONSULTA EN LA WEB</h3>
+<ul>
+<li>
+<p><strong>Teoría de la utilidad</strong>
+    <a href="https://web.archive.org/web/20250801233024/https://upcommons.upc.edu/server/api/core/bitstreams/e275ee44-d1d0-442b-98ac-55f84bbbd402/content#page=91.24">http://melca.com.ar/archivos/apuntes/Toma%20de%20decisiones%20Analisis%20y%20entorno%20organizativo/OE00602C.pdf</a></p>
+</li>
+<li>
+<p><strong>El análisis coste-volumen-beneficio bajo incertidumbre</strong>
+    <a href="https://web.archive.org/web/20250801233619/https://documentacion.fundacionmapfre.org/documentacion/publico/es/media/group/1057592.do">http://www.mapfre.com/documentacion/publico/118n/catalogo_imagenes/grupo.cmd?path=1057592</a></p>
+</li>
+<li>
+<p><strong>Capítulo 3 Modelos de preferencias probabilística</strong>
+    <a href="https://web.archive.org/web/20250801234106/https://www.angelfire.com/ak6/publicaciones/4_capitulo_3.pdf">http://www.angelfire.com/ak6/publicaciones/4_capitulo_3.pdf</a></p>
+</li>
+<li>
+<p><strong>Ejercicios de aplicación con solución</strong>
+    <a href="https://web.archive.org/web/20250801234501/http://admoperaciones.pe.tripod.com/ejercicios/parte3/aplica_con_solucion2.pdf">http://admoperaciones.pe.tripod.com/ejercicios/parte3/aplica_con_solucion2.pdf</a></p>
+</li>
+</ul>
+<hr />
+<h3 id="ejemplo">EJEMPLO</h3>
+<p>Para resolver este ejemplo se tomará como base la información proporcionada en el ejemplo de la <strong>Unidad 1, 5 y 6</strong>.</p>
+<p>De acuerdo al rendimiento obtenido, el decisor debe decidir entre dos alternativas:</p>
+<p><span class="arithmatex">\(A_1\)</span>: Comprar la parcela en A</p>
+<p><span class="arithmatex">\(A_2\)</span>: Comprar la parcela en B</p>
+<p>Y partiendo de la demanda que se proyecta para los próximos años y las probabilidades asociadas, los resultados que se consideran son los siguientes:</p>
+<p><span class="arithmatex">\(R_1\)</span>: Se construye en el lugar A y la demanda es alta</p>
+<p><span class="arithmatex">\(R_2\)</span>: Se construye en el lugar A y la demanda es media</p>
+<p><span class="arithmatex">\(R_3\)</span>: Se construye en el lugar A y la demanda es baja</p>
+<p><span class="arithmatex">\(R_4\)</span>: Se construye en el lugar B y la demanda es alta</p>
+<p><span class="arithmatex">\(R_5\)</span>: Se construye en el lugar B y la demanda es media</p>
+<p><span class="arithmatex">\(R_6\)</span>: Se construye en el lugar B y la demanda es baja</p>
+<p>Se aplicó el <strong>Criterio del Valor Presente</strong> para determinar la mejor estrategia a seguir, de lo cual se obtuvo como resultado que <span class="arithmatex">\(E[A_2] &gt; E[A_1]\)</span>, lo cual indica que se debe seleccionar la alternativa <span class="arithmatex">\(A_2\)</span>, es decir, comprar la parcela para construir el hotel en B.</p>
+<p>Igualmente, se realizó cálculo de la <strong>función de Utilidad</strong> correspondiente a la actitud del decisor frente al riesgo, obteniéndose como resultado <span class="arithmatex">\(E[U(A_2)] &gt; E[U(A_1)]\)</span>, es decir, seleccionar la alternativa B o comprar la parcela para construir el hotel en B.</p>
+<p>Considerando los resultados anteriores, se requiere calcular el <strong>Valor Esperado de la Información Perfecta</strong> con el objeto de determinar si es necesario o no solicitar información adicional para tomar la decisión definitiva al problema de la compra y construcción del CC.</p>
+<p>Es importante resaltar que para el cálculo del VEIP se deberá considerar la función de utilidad obtenida con anterioridad. Esta acotación se realiza ya que el <strong>Valor Esperado de la Información Perfecta</strong> también puede ser obtenido a partir de un análisis en donde no se incluye el resultado generado con el cálculo de la función de utilidad.</p>
+<hr />
+<p>Para dar respuesta a este planteamiento se supone que se cuenta con un <strong>pronosticador perfecto</strong>, igualmente se considera la función de utilidad obtenida para construir el árbol de decisión correspondiente, para ello se tiene:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Resultado</th>
+<th style="text-align: center;">Valor Presente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_1\)</span></td>
+<td style="text-align: center;">297,72</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_2\)</span></td>
+<td style="text-align: center;">-42,51</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_3\)</span></td>
+<td style="text-align: center;">-382,75</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_4\)</span></td>
+<td style="text-align: center;">401,71</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_5\)</span></td>
+<td style="text-align: center;">61,47</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_6\)</span></td>
+<td style="text-align: center;">-278,76</td>
+</tr>
+</tbody>
+</table>
+<p>Representado a través del siguiente árbol de decisión:</p>
+<pre class="mermaid"><code>---
+config:
+  theme: neutral
+---
+flowchart LR 
+%% nodos de Decisión
+  A@{shape:rect, label: " "}
+%% nodos de incertidumbre 
+  B@{shape: junction}
+  C@{shape: junction}
+  D@{shape: junction}
+%% nodos terminales
+  E@{shape: sm-circ}
+  F@{shape: sm-circ}
+  G@{shape: sm-circ}
+  H@{shape: sm-circ}
+  I@{shape: sm-circ}
+  J@{shape: sm-circ}
+%% nodos anotaciones textuales
+  text1@{shape:text, label: "U(297,72)"}
+  text2@{shape:text, label: "U(-42,51)"}
+  text3@{shape:text, label: "U(-382,75)"}
+  text4@{shape:text, label: "U(401,71)"}
+  text5@{shape:text, label: "U(61,47)"}
+  text6@{shape:text, label: "U(-278,76)"}
+  text7@{shape:text, label: "U(401,71-K)"}
+  text8@{shape:text, label: "U(61,47-K)"}
+  text9@{shape:text, label: "U(-278,76-K)"}
+%% Árbol de decisión
+  subgraph "$$0,3 \cdot U(401,71-K) + 0,5 \cdot U(61,47-K) + 0,2 \cdot U(-278,76-K)$$"
+  direction LR
+    A ~~~ text7
+    A --"$$\theta_1 \quad 0,3$$" --&gt; B
+    A ~~~ text8
+    A --"$$\theta_2 \quad 0,5$$" --&gt; C
+    A ~~~ text9
+    A --"$$\theta_3 \quad 0,2$$" --&gt; D 
+
+    B --"$$A_1$$"--&gt; E
+    B --"$$A_2$$"--&gt; F
+    C --"$$A_1$$"--&gt; G
+    C --"$$A_2$$"--&gt; H
+    D --"$$A_1$$"--&gt; I
+    D --"$$A_2$$"--&gt; J
+    E ~~~ text1
+    F ~~~ text2
+    G ~~~ text3
+    H ~~~ text4
+    I ~~~ text5
+    J ~~~ text6
+  end
+  classDef text, stroke-width:0px;
+  class text1,text2,text3,text4,text5,text6,text7,text8,text9 text;</code></pre>
+<p>Este mismo árbol puede resumirse de la siguiente forma:</p>
+<pre class="mermaid"><code>---
+config:
+  theme: neutral
+---
+flowchart LR
+%% nodos de Decisión
+  A@{shape:rect, label: " "}
+%% nodos de incertidumbre 
+  B@{shape: junction}
+  C@{shape: junction}
+  D@{shape: junction}
+%% nodos de anotaciones textuales
+  text4@{shape:text, label: "A₂=U(401,71-K)"}
+  text5@{shape:text, label: "A₂=U(61,47-K)"}
+  text6@{shape:text, label: "A₂=U(-278,76-K)"}
+%% Árbol de decisión
+  subgraph "$$0,3 \cdot U(401,71-K) + 0,5 \cdot U(61,47-K) + 0,2 \cdot U(-278,76-K)$$"
+  direction LR
+    A --"$$\theta_1 \quad 0,3 $$"--&gt; B ~~~ text4
+    A --"$$\theta_2 \quad 0,5 $$"--&gt; C ~~~ text5
+    A --"$$\theta_3 \quad 0,2 $$"--&gt; D ~~~ text6  
+  end
+  classDef text, stroke-width:0px;
+  class text4,text5,text6,text7,text8,text9 text;</code></pre>
+<p>El <strong>valor esperado de la utilidad con la información a priori de la mejor alternativa</strong>, calculado anteriormente es 1,03, con lo que se construye la siguiente ecuación, la cual se resolverá por tanteo, porque no es lineal o continua:</p>
+<div class="arithmatex">\[0,3 \cdot U(401,71-K) + 0,5 \cdot U(61,47-K) + 0,2 \cdot U(-278,76-K) = 1,03\]</div>
+<p>donde <span class="arithmatex">\(K\)</span> es la cantidad que se estará dispuesto a pagar si se solicita información adicional. A continuación se asignan valores a <span class="arithmatex">\(K\)</span> y se sustituyen para el cálculo de la ecuación anterior, como sigue:</p>
+<p><strong>Para <span class="arithmatex">\(K=100\)</span></strong></p>
+<p><span class="arithmatex">\(U(301,71) = 0,50\)</span></p>
+<p><span class="arithmatex">\(U(-38,53) = \frac{1}{192}(-38,53) + \frac{43}{42} = 1,139\)</span></p>
+<p><span class="arithmatex">\(U(-378,76) = \frac{1}{192}(-378,76) + \frac{43}{42} = -0,632\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(301,71) + 0,5 \cdot U(-38,53) + 0,2 \cdot U(-378,76) \\ 0,3 \cdot 0,50 + 0,5 \cdot 1,139 + 0,2 \cdot (-0,632) = 0,593 &lt; 1,03\)</span></p>
+<p><strong>Para <span class="arithmatex">\(K=50\)</span></strong></p>
+<p><span class="arithmatex">\(U(351,71) = 0,50\)</span></p>
+<p><span class="arithmatex">\(U(11,47) = \frac{1}{192}(11,47) + \frac{43}{32} = 1,399\)</span></p>
+<p><span class="arithmatex">\(U(-328,76) = \frac{1}{192}(-328,76) + \frac{43}{32} = -0,372\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(351,71) + 0,5 \cdot U(11,47) + 0,2 \cdot U(-328,76) \\ 0,3 \cdot 0,50 + 0,5 \cdot 1,399 + 0,2 \cdot (-0,372) = 0,775 &lt; 1,03\)</span></p>
+<p><strong>Para <span class="arithmatex">\(K=25\)</span></strong></p>
+<p><span class="arithmatex">\(U(376,71) = 0,50\)</span></p>
+<p><span class="arithmatex">\(U(36,47) = \frac{1}{192}(36,47) + \frac{43}{32} = 1,529\)</span></p>
+<p><span class="arithmatex">\(U(-303,76) = \frac{1}{192}(-303,76) + \frac{43}{32} = -0,242\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(376,71) + 0,5 \cdot U(36,47) + 0,2 \cdot U(-303,76) \\ 0,3 \cdot 0,50 + 0,5 \cdot 1,529 + 0,2 \cdot (-0,242) = 0,866 &lt; 1,03\)</span></p>
+<p><strong>Para <span class="arithmatex">\(K=0\)</span></strong></p>
+<p><span class="arithmatex">\(U(401,71) = 0,50\)</span></p>
+<p><span class="arithmatex">\(U(61,47) = \frac{3}{80}(61,47) + \frac{17}{4} = 1,944\)</span></p>
+<p><span class="arithmatex">\(U(-278,76) = \frac{1}{192}(-278,76) + \frac{43}{32} = -0,108\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(401,71) + 0,5 \cdot U(61,47) + 0,2 \cdot U(-278,76) \\0,3 \cdot 0,50 + 0,5 \cdot 1,944 + 0,2 \cdot (-0,108) = 1,014 &lt; 1,03\)</span></p>
+<p>A partir de los resultados anteriores, se considera <span class="arithmatex">\(K=0\)</span> como valor VEIP o el máximo valor que conviene pagar para obtener información adicional. En este sentido, no se recomienda hacer dicha solicitud para tomar la decisión definitiva al problema de la construcción del CC.</p>
+<hr />
+<h3 id="ejercicio-de-autoevaluacion">EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p>El planteamiento del presente ejercicio de autoevaluación es continuación del enunciado propuesto como ejercicio de autoevaluación en la <strong>Unidad 6</strong>, es por ello que para el desarrollo del mismo se considerarán los resultados obtenidos anteriormente. Se sugiere la resolución del problema en dicha unidad.</p>
+<p>Adicionalmente a la información obtenida anteriormente, se requiere determinar el <strong>Valor Esperado de la Información Perfecta</strong>, según la <strong>función de Utilidad</strong> obtenida en la <strong>Unidad 6</strong>. De acuerdo a ello, ¿recomendaría al dueño de la empresa adquirir información adicional a partir de un estudio de mercado? En caso afirmativo, ¿cuál sería el máximo costo que podría pagar el dueño de la empresa por ello?</p>
+<hr />
+<h3 id="ejercicios-propuestos">EJERCICIOS PROPUESTOS</h3>
+<ol>
+<li>Con el objeto de contar con definiciones claras para el estudio de la unidad y partiendo de las lecturas realizadas, con la ayuda del diccionario, la bibliografía recomendada y/o realizando búsquedas en Internet, defina con sus propias palabras los conceptos más relevantes estudiados en esta unidad, como son <strong>pronosticador perfecto</strong>, <strong>valor esperado de la información perfecta</strong>, <strong>análisis a posteriori y valor de la información adicional</strong>, <strong>el valor de la información y la actitud ante el riesgo del decisor</strong>, <strong>el valor de la información y la pérdida de oportunidad</strong>.</li>
+<li>A partir de los conceptos definidos y de la información manejada especifique de qué manera se justifica la conveniencia o no, de adquirir información adicional, considerando el <strong>Valor Esperado de la Información Perfecta</strong>, dada una situación de decisión bajo un estado de conocimiento.</li>
+<li>Represente de forma gráfica los pasos que se deben seguir para determinar el <strong>valor de la información perfecta</strong> en el proceso de decisión considerando sus elementos y características, para complementar los conceptos manejados y definidos en la actividad 1 y 2.</li>
+<li>Intercambie los conceptos y ejemplos obtenidos en los puntos anteriores con su grupo de estudio, con el propósito de aclarar cualquier duda que pueda existir a partir de la retroalimentación.</li>
+<li>Considerando las especificaciones del trabajo práctico a resolver, identifique los elementos solicitados, tomando como base el ejemplo y el ejercicio de autoevaluación aquí presentados.</li>
+</ol>
+<p>Tome nota de las dudas que no haya podido resolver hasta el momento y consulte al asesor de su Centro Local.</p>
+<hr />
+<h3 id="respuesta-del-ejercicio-de-autoevaluacion">RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p>A partir de la función de utilidad obtenida, suponiendo que se cuenta con un pronosticador perfecto, se construye el árbol de decisión correspondiente, para ello se tiene:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Resultado</th>
+<th style="text-align: left;">Valor Presente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_1\)</span></td>
+<td style="text-align: left;">26,97</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_2\)</span></td>
+<td style="text-align: left;">-427,93</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_3\)</span></td>
+<td style="text-align: left;">-1.110,29</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_4\)</span></td>
+<td style="text-align: left;">-15,01</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_5\)</span></td>
+<td style="text-align: left;">-469,92</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_6\)</span></td>
+<td style="text-align: left;">-1.152,28</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_7\)</span></td>
+<td style="text-align: left;">655,85</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_8\)</span></td>
+<td style="text-align: left;">200,94</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_9\)</span></td>
+<td style="text-align: left;">-481,42</td>
+</tr>
+</tbody>
+</table>
+<p>Representado a través del siguiente árbol de decisión:</p>
+<pre class="mermaid"><code>---
+config:
+  theme: neutral
+---
+flowchart LR
+%% nodos de Decisión
+  A@{shape:rect, label: " "}
+%% nodos de incertidumbre 
+  B@{shape: junction}
+  C@{shape: junction}
+  D@{shape: junction}
+  E@{shape: sm-circ}
+  F@{shape: sm-circ}
+  G@{shape: sm-circ}
+  H@{shape: sm-circ}
+  I@{shape: sm-circ}
+  J@{shape: sm-circ}
+%% nodos de anotaciones textuales
+  text1@{shape:text, label: "U(26,97-K)"}
+  text2@{shape:text, label: "U(-427,93-K)"}
+  text3@{shape:text, label: "U(-1.110,29-K)"}
+  text4@{shape:text, label: "U(-15,01-K)"}
+  text5@{shape:text, label: "U(-469,92-K)"}
+  text6@{shape:text, label: "U(-1.152,28-K)"}
+  text7@{shape:text, label: "U(655,85-K)"}
+  text8@{shape:text, label: "U(200,94-K)"}
+  text9@{shape:text, label: "U(-481,42-K)"}
+%% Árbol de decisión
+  subgraph "$$0,3 \cdot U(655,85-K) + 0,5 \cdot U(200,94-K) + 0,2 \cdot U(-481,42-K)$$"
+  direction LR
+    A ~~~ text7
+    A --"$$\theta_1 \quad 0,3$$" --&gt; B 
+    A ~~~ text8
+    A --"$$\theta_2 \quad 0,5$$" --&gt; C 
+    A ~~~ text9
+    A --"$$\theta_3 \quad 0,2$$" --&gt; D
+
+    B --"$$A_1$$"--&gt; E
+    B --"$$A_2$$"--&gt; F
+    C --"$$A_1$$"--&gt; G
+    C --"$$A_2$$"--&gt; H
+    D --"$$A_1$$"--&gt; I
+    D --"$$A_2$$"--&gt; J
+    E ~~~ text1
+    F ~~~ text2
+    G ~~~ text3
+    H ~~~ text4
+    I ~~~ text5
+    J ~~~ text6
+  end</code></pre>
+<p>Este mismo árbol puede representarse de la siguiente forma:</p>
+<pre class="mermaid"><code>---
+config:
+  theme: neutral
+---
+flowchart LR
+%% nodos de Decisión
+  A@{shape:rect, label: " "}
+%% nodos de incertidumbre
+  B@{shape: junction}
+  C@{shape: junction}
+  D@{shape: junction}
+%% nodos de anotaciones textuales
+  text7@{shape:text, label: "A₂=U(655,85-K)"}
+  text8@{shape:text, label: "A₂=U(200,94-K)"}
+  text9@{shape:text, label: "A₂=U(-481,42-K)"}
+%% Árbol de decisión
+  subgraph "$$0,3 \cdot U(655,85-K) + 0,5 \cdot U(200,94-K) + 0,2 \cdot U(-481,42-K)$$"
+  direction LR
+    A --"$$\theta_1 \quad 0,3$$" --&gt; B ~~~ text7
+    A --"$$\theta_2 \quad 0,5$$" --&gt; C ~~~ text8
+    A --"$$\theta_3 \quad 0,2$$" --&gt; D ~~~ text9  
+  end</code></pre>
+<p>El <strong>valor esperado de la utilidad con la información a priori de la mejor alternativa</strong>, calculado es 1,497, con lo que se construye la siguiente ecuación, la cual se resolverá por tanteo, porque no es lineal o continua:</p>
+<div class="arithmatex">\[0,3 \cdot U(655,85-K) + 0,5 \cdot U(200,94-K) + 0,2 \cdot U(-481,42-K) = 1,497\]</div>
+<p>donde <span class="arithmatex">\(K\)</span> es la cantidad que se estará dispuesto a pagar si se solicita información adicional.</p>
+<p><strong>Para <span class="arithmatex">\(K=500\)</span></strong></p>
+<p><span class="arithmatex">\(U(155,85) = \frac{1}{1.000}(155,85) + \frac{39}{30} = 1,456\)</span></p>
+<p><span class="arithmatex">\(U(-299,06) = \frac{1}{1.000}(-299,06) \frac{39}{30} 1 = 1,001\)</span></p>
+<p><span class="arithmatex">\(U(-981,42) = \frac{3}{800}(-981,42) + \frac{7}{2} = -0,180\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(155,85) + 0,5 \cdot U(-299,06) + 0,2 \cdot U(-981,42) \\=0,3 \cdot 1,456 + 0,5 \cdot 1,001 + 0,2 \cdot (-0,180) =0,901 &lt; 1,497\)</span></p>
+<p><strong>Para <span class="arithmatex">\(K=100\)</span></strong></p>
+<p><span class="arithmatex">\(U(555,85) = \frac{1}{1.000}(555,85) + \frac{30}{39} = 1,855\)</span></p>
+<p><span class="arithmatex">\(U(100,94) = \frac{1}{1.000}(100,94) + \frac{30}{39} = 1,400\)</span></p>
+<p><span class="arithmatex">\(U(-581,42) = \frac{1}{1.000}(-581,42) + \frac{30}{39} = 0,719\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(555,85) + 0,5 \cdot U(100,94) + 0,2 \cdot U(-581,42) \\=0,3 \cdot 1,855 + 0,5 \cdot 1,400 + 0,2 \cdot 0,719 =  1,451 &lt; 1,497\)</span></p>
+<p><strong>Para <span class="arithmatex">\(K=50\)</span></strong></p>
+<p><span class="arithmatex">\(U(605,85) = \frac{1}{1.000}(605,85) + \frac{30}{39} = 1,906\)</span></p>
+<p><span class="arithmatex">\(U(150,94) = \frac{1}{1.000}(150,94) + \frac{30}{39} = 1,451\)</span></p>
+<p><span class="arithmatex">\(U(-531,42) = \frac{1}{1.000}(-531,42) + \frac{30}{39} = 0,769\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(605,85) + 0,5 \cdot U(150,94) + 0,2 \cdot U(-531,42) \\=0,3 \cdot 1,906 + 0,5 \cdot 1,451 + 0,2 \cdot 0,769 = 1,451 &lt; 1,497\)</span></p>
+<p><strong>Para <span class="arithmatex">\(K=25\)</span></strong></p>
+<p><span class="arithmatex">\(U(630,85) = \frac{1}{1.000}(630,85) + \frac{30}{39} = 1,931\)</span></p>
+<p><span class="arithmatex">\(U(175,94) = \frac{1}{1.000}(175,94) + \frac{30}{39} = 1,476\)</span></p>
+<p><span class="arithmatex">\(U(-506,42) = \frac{1}{1.000}(-506,42) + \frac{30}{39} = 0,794\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(630,85) + 0,5 \cdot U(175,94) + 0,2 \cdot U(-506,42) =\\0,3 \cdot 1,931 + 0,5 \cdot 1,476 + 0,2 \cdot 0,794 = 1,476 &lt; 1,497\)</span></p>
+<p><strong>Para <span class="arithmatex">\(K=0\)</span></strong></p>
+<p><span class="arithmatex">\(U(655,85) = \frac{1}{1.000}(655,85) + \frac{30}{39} = 1,956\)</span></p>
+<p><span class="arithmatex">\(U(200,94) = \frac{1}{1.000}(200,94) + \frac{30}{39} = 1,501\)</span></p>
+<p><span class="arithmatex">\(U(-481,42) = \frac{1}{1.000}(-481,42) + \frac{30}{39} = 0,819\)</span></p>
+<p><span class="arithmatex">\(0,3 \cdot U(655,85) + 0,5 \cdot U(200,94) + 0,2 \cdot U(-481,42) \\=0,3 \cdot 1,956 + 0,5 \cdot 1,501 + 0,2 \cdot 0,819 = 1,501 &gt; 1,497\)</span></p>
+<p>Según los resultados obtenidos, se recomienda adquirir información adicional a partir de un estudio de mercado, siendo el <strong>Valor Esperado de la Información Perfecta (VEIP)</strong>, es el máximo precio que se debe pagar por el.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.footnote.tooltips"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../javascripts/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

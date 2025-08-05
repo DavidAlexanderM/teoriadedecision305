@@ -1,0 +1,1799 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://teoriadedecision.github.io/guia-instruccional/UNIDAD5/">
+      
+      
+        <link rel="prev" href="../MODULOII/">
+      
+      
+        <link rel="next" href="../UNIDAD6/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Unidad 5 - Teoría de Decisión Guía Instruccional</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unidad-5" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-header__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Teoría de Decisión Guía Instruccional
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Unidad 5
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-nav__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Teoría de Decisión Guía Instruccional
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Inicio
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Contenidos
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Contenidos
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CUBIERTA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cubierta
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CONTRAPORTADA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contraportada
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PORTADILLA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Portadilla
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INDICE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Indice
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INTRODUCCION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introducción
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PAUTAS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Pautas de Estudio de La guía Instruccional
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ICONOS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Iconos empleados en la guía
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo I
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 1
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOII/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo II
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Unidad 5
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 5
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#las-preferencias-del-decisor" class="md-nav__link">
+    <span class="md-ellipsis">
+      LAS PREFERENCIAS DEL DECISOR
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LAS PREFERENCIAS DEL DECISOR">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      INTRODUCCIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 5
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 5
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#atencion" class="md-nav__link">
+    <span class="md-ellipsis">
+      ATENCIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consultas-en-otros-libros" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTAS EN OTROS LIBROS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 6
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 8
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#las-preferencias-del-decisor" class="md-nav__link">
+    <span class="md-ellipsis">
+      LAS PREFERENCIAS DEL DECISOR
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LAS PREFERENCIAS DEL DECISOR">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      INTRODUCCIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 5
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 5
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#atencion" class="md-nav__link">
+    <span class="md-ellipsis">
+      ATENCIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consultas-en-otros-libros" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTAS EN OTROS LIBROS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unidad-5">UNIDAD 5</h1>
+<h2 id="las-preferencias-del-decisor">LAS PREFERENCIAS DEL DECISOR</h2>
+<h3 id="introduccion">INTRODUCCIÓN</h3>
+<p>Cuando una persona participa en un proceso de decisión, establece un orden para las alternativas incluidas como parte en ese proceso. Este orden se establece con un conocimiento a priori, el cual siempre existe, independientemente de la capacidad del individuo para establecer las prioridades de las alternativas. En este sentido, se puede decir que en general todos los decisores son capaces, frente a un problema simple, de ordenar las alternativas desde la más satisfactoria hasta la menos satisfactoria. De acuerdo con ello, con el estudio de esta unidad, la cual forma parte de los contenidos desarrollados en el trabajo práctico de la asignatura, el estudiante podrá conocer los <strong>criterios de valoración</strong> de las diferentes alternativas de solución de un problema de decisión y los <strong>índices de comparación</strong> de acuerdo con las preferencias del decisor.</p>
+<hr />
+<h3 id="objetivo-unidad-5">OBJETIVO UNIDAD 5</h3>
+<p>Aplicar el <strong>Criterio del Valor Presente</strong> en la elección de la mejor alternativa en problemas de decisión, cuyos resultados o consecuencias se producen en el transcurso del tiempo.</p>
+<p><strong>Sinopsis del contenido</strong>: Preferencias del decisor, valor y preferencias temporales. Criterios de valoración y asignación de valores. Criterios o índices de comparación de alternativas.</p>
+<h3 id="instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-5">Instrucciones y recomendaciones para el estudio del contenido de la Unidad 5</h3>
+<p>5 1.  Estudie en el Texto UNA "Teoría de Decisiones", la Unidad 6 "Las preferencias del decisor", con el propósito de conocer el contenido relacionado con la unidad.</p>
+<p>5 2.  Identifique los conceptos más importantes utilizados en el contenido de la unidad para facilitar su aplicación en la resolución de los ejercicios propuestos.</p>
+<p>5 3.  Realice el ejercicio de autoevaluación que se encuentra al final de la unidad para verificar los conocimientos adquiridos con el estudio de los contenidos definidos y realice la retroalimentación correspondiente.</p>
+<p>5 4.  Estudie en el texto de "Selección de Lecturas UNA" la lectura 5.1 "Preferencia: Comportamientos posibles", para identificar conceptos que sirvan como complemento a los identificados en 5.2.</p>
+<hr />
+<h3 id="para-recordar">PARA RECORDAR</h3>
+<p><strong>Preferencias del decisor</strong>: Los problemas de decisión están presentes en cualquier momento de la vida. Considerando este hecho, la mayoría de las veces que se enfrenta a uno de estos problemas se utiliza la lógica, intuición y experiencia para tratar de tomar una decisión acertada. Sin embargo, existen muchas situaciones donde la incertidumbre, cantidad de información, disparidad de criterios o simplemente la complejidad del problema, hacen que la razón, la intuición o la experiencia den lugar a decisiones erróneas. Al considerar lo planteado, el decisor debe tener una buena comprensión del problema que incluya la identificación de su <strong>sistema de preferencias</strong> (sustentado en criterios, códigos y experiencias), de las alternativas, de los eventos incontrolables, los resultados y el comportamiento de los elementos del universo. Igualmente, debe conocer una forma de medir esos elementos y sus preferencias, una cantidad adicional de variables, elementos, funciones y métodos, de manera de permitir tomar mejores decisiones.</p>
+<p>Con base en lo anterior, se puede decir que el decisor debe contemplar el universo desde dos perspectivas distintas: una visión a priori y una a posteriori. En la visión a priori, se analiza el universo existente en ese momento y/o en cualquier momento posterior (futuro). En la perspectiva a posteriori, se cuestiona el universo existente en ese momento y/o en cualquier momento anterior (pasado).</p>
+<p>Se debe resaltar que en los problemas de decisión se utilizan <strong>modelos de representación de preferencias</strong> que resulten cercanos al decisor y a su disciplina o campo de trabajo. Por ejemplo, si el decisor pertenece al área técnica se puede sentir más cómodo representando sus preferencias mediante valores numéricos. Sin embargo, si pertenece a otro tipo de disciplina, menos técnica, como son las áreas sociales, el decisor puede preferir expresar sus preferencias utilizando expresiones más cercanas al lenguaje humano tales como las palabras o términos lingüísticos. Independientemente de cómo se maneje el tipo de valoración, se deben definir mecanismos que permitan transformar las preferencias del decisor en representaciones formales orientadas a un tratamiento matemático, racional y consistente considerando la información manejada.</p>
+<p>De acuerdo con lo anterior, el comportamiento del decisor estaría descrito por:</p>
+<ol>
+<li>Conocer las alternativas relevantes para la situación.</li>
+<li>Conocer las consecuencias que van unidas a cada alternativa. Este conocimiento puede ser de tres tipos: en situaciones de certidumbre, de riesgo y de incertidumbre.</li>
+<li>Disponer de una preferencia de ordenación o jerarquización entre todas las consecuencias.</li>
+<li>
+<p>Seleccionar la alternativa considerando sus consecuencias, a partir del caso de la situación:</p>
+<p>a. En caso de certidumbre, la alternativa a seleccionar resulta evidente.</p>
+<p>b. En caso de riesgo, se selecciona la alternativa para la cual la compensación esperada es mayor.</p>
+<p>c. En caso de incertidumbre, la selección resulta problemática, por lo que se aplican las reglas del riesgo mínimo.</p>
+</li>
+</ol>
+<p><strong>Ejemplos</strong>: Se consideran los siguientes problemas de decisión:</p>
+<ul>
+<li>Una persona que decide adquirir un automóvil tendrá en cuenta los criterios como precio, capacidad, estética, consumo y seguridad.</li>
+<li>Un estudiante debe decidir qué carrera universitaria elegir considerando sus aptitudes, gustos, dificultad, duración y costo.</li>
+<li>Una persona debe decidir la compra de una vivienda teniendo en cuenta precio, ubicación, tamaño, servicios.</li>
+</ul>
+<p><strong>Decisiones en grupo</strong>: Todas las consideraciones que se han mencionado anteriormente se refieren generalmente a un único decisor, especialmente cuando se hace referencia a las preferencias. Sin embargo, es muy habitual que la decisión no deba tomarla una única persona, sino un grupo de ellas. De hecho, la gran mayoría de las decisiones relacionadas con la sostenibilidad deben tomarse en grupo, precisamente para garantizar el apoyo a largo plazo de las mismas, en ocasiones debiendo participar toda la sociedad. Una posibilidad de tomar decisiones en grupo es la votación.</p>
+<p><strong>Preferencias temporales</strong>: La preferencia temporal es una característica presente en todo acto humano que consiste en valuar los bienes presentes por encima de los bienes futuros. Se dice que la teoría de la preferencia temporal es una guía de la acción humana, donde el ser humano, siempre y en todo caso, prefiere la satisfacción más próxima a la más remota, es decir, prefiere consumir en el presente a hacerlo en el futuro, o dicho de otra forma, valora más los bienes presentes que los futuros.</p>
+<p>Concebir lo contrario sería como no llegar nunca a consumir ni a disfrutar porque cuando llegue el futuro, este ya no lo es, será el presente y por tanto se pospondría de nuevo la decisión de consumir y así sucesivamente. Esto último no ocurre de esta manera en la lógica humana, debido a que el hombre actúa siempre intentando dar satisfacción inmediata al cumplimiento de sus fines, para ello (y dado que los recursos siempre son limitados) deberá elegir entre ellos, poniendo de manifiesto su preferencia temporal, repartiendo los recursos disponibles entre el consumo presente y futuro, es decir, entre ahorro y consumo.</p>
+<p><strong>Ejemplo</strong>: Se ha observado que las personas no son indiferentes al momento del tiempo en el que tienen lugar los costes y los beneficios. Así, si el proyecto de inversión A proporciona 50.000 BsF dentro de 2 años y el proyecto B genera igual rendimiento dentro de 5 años, normalmente se preferirá A.</p>
+<p>En el caso de los costes ocurre justamente lo contrario: si la inversión A exige un desembolso de 50.000 BsF en el momento actual y la inversión B requiere el mismo gasto, pero dentro de 3 años, a cambio de obtener en ambos supuestos 150.000 BsF al cabo de 5 años, el proyecto B será el elegido.</p>
+<p>Esta desigual valoración que se hace de las ganancias y costes, en función de cuál sea el momento del tiempo cuando se producen, proviene de lo que en economía se denomina <strong>preferencia temporal</strong>.</p>
+<p><strong>Criterios o índices de comparación de alternativas</strong>: Los criterios pueden ser definidos como los distintos aspectos de la realidad que inciden de alguna manera en las ventajas o inconvenientes de las alternativas disponibles como soluciones al problema. Los <strong>criterios de decisión</strong> están representados por los objetivos, atributos y metas que asocia a cada alternativa un número y expresa las preferencias del decisor por los resultados asociados a dicha alternativa. Por otro lado, especifican qué se busca y cómo se evalúa lo que se busca. De acuerdo con ello se establecen los siguientes tipos de criterios:</p>
+<ul>
+<li><strong>Factores</strong>: los aspectos que aumentan o disminuyen la valoración de una alternativa como solución al problema, los cuales pueden ser cuantitativos u ordinales.</li>
+<li><strong>Restricciones</strong>: los aspectos de la realidad que determinan las alternativas válidas/aceptables y cuáles no como solución al problema. Las restricciones son siempre binarias.</li>
+</ul>
+<p>De igual manera, y ante la gran variedad de situaciones o problemas de decisión que se pueden presentar en la vida real, la <strong>Teoría de la Decisión</strong> ha establecido una serie de criterios que permiten clasificar los problemas atendiendo a diferentes puntos de vista:</p>
+<ul>
+<li>Según el número de criterios que se han de valorar en la toma de decisión.</li>
+<li>Según el ambiente de decisión donde se ha de tomar la decisión.</li>
+<li>Según el número de decisores que participan en el proceso de decisión.</li>
+</ul>
+<p>De acuerdo con la clasificación anterior, se habla de <strong>problemas con un solo criterio</strong> y <strong>problemas multicriterio</strong>. En los problemas con un solo criterio se evalúan las alternativas tomando en cuenta un único valor que representa la valoración dada a esa alternativa. La solución se obtiene a partir de la alternativa que mejor resuelve el problema considerando la valoración de dicha alternativa como único criterio de decisión. Por otro lado, los problemas multicriterios son problemas de decisión en los que para evaluar las alternativas se tienen en cuenta los valores de dos o más criterios que definen las características de cada alternativa. La alternativa solución será aquella que mejor resuelva el problema considerando todos estos criterios.</p>
+<p><strong>Ejemplo</strong>: Supóngase que se plantea cambiar de trabajo, teniéndose tres posibles alternativas, cada una de ellas caracterizada por tres criterios como son el sueldo, la ubicación geográfica y el tipo de trabajo que se va a desarrollar.</p>
+<p>Este problema puede ser muy simple si para tomar la decisión se considera como único criterio de decisión elegir la alternativa con mejor sueldo. Sin embargo, este mismo problema se complicaría, y el proceso para resolverlo sería diferente, si además se considera como criterio el tipo de trabajo y/o ubicación geográfica del mismo. En este caso, se estaría ante un problema en el que se deben considerar varios criterios antes de tomar una decisión y por lo tanto, se estaría hablando de un <strong>problema de decisión multicriterio</strong>, los cuales son más complejos de resolver que los problemas en los que solo hay que tener en cuenta un criterio para obtener la solución. En este sentido, cada criterio puede establecer un orden de preferencia particular y diferente sobre el conjunto de alternativas.</p>
+<p><strong>Criterios de valoración y asignación de valores</strong>: Para seleccionar la alternativa más adecuada al dar solución a un problema de decisión se hace uso de la <strong>regla de decisión</strong>, definida como el procedimiento o mecanismo de combinación de criterios para producir una única valoración de cada alternativa.</p>
+<p>La elección de uno u otro de los criterios de valoración dependerá del tipo de decisión que se pretenda adoptar. Al hablar de tipo de decisión se hace referencia básicamente a dos opciones: aceptar o rechazar. Siguiendo lo planteado en el ejemplo dado en la definición anterior, el decisor de acuerdo a los criterios considerados deberá aceptar o no la propuesta de empleo.</p>
+<p><strong>Valor Presente (VP)</strong>: Generalmente, en la toma de decisiones se considera como criterio de decisión el <strong>Valor Presente (VP)</strong>, el cual es la diferencia entre el valor presente de todas las entradas en efectivo menos el valor presente de todas las inversiones. Este método consiste en determinar la equivalencia en el tiempo cero de los flujos de efectivo futuros que genera un proyecto y comparar esta equivalencia con el desembolso inicial. Cuando dicha equivalencia es mayor que el desembolso inicial, o este valor es positivo, es recomendable que el proyecto sea aceptado. Por el contrario, la regla de VP establece que se debe rechazar un proyecto si su VP es negativo. El VP permite determinar si una inversión cumple con el objetivo básico financiero: MAXIMIZAR la inversión. En tanto, si el VP es cero, se está indiferente entre aceptarlo o no.</p>
+<p>De acuerdo con lo establecido por el criterio del Valor Presente, y considerando los resultados obtenidos una vez aplicada la fórmula correspondiente para su cálculo, se tiene lo siguiente:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Valor</th>
+<th style="text-align: left;">Significado</th>
+<th style="text-align: left;">Decisión a tomar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(VP &gt; 0\)</span></td>
+<td style="text-align: left;">La inversión produciría ganancias por encima de la rentabilidad exigida</td>
+<td style="text-align: left;">El proyecto puede aceptarse</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(VP &lt; 0\)</span></td>
+<td style="text-align: left;">La inversión produciría ganancias por debajo de la rentabilidad exigida</td>
+<td style="text-align: left;">El proyecto debería rechazarse</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(VP = 0\)</span></td>
+<td style="text-align: left;">La inversión no produciría ni ganancias ni pérdidas</td>
+<td style="text-align: left;">Dado que el proyecto no agrega valor monetario por encima de la rentabilidad exigida  la decisión debería basarse en otros criterios como la obtención de un mejor posicionamiento en el mercado</td>
+</tr>
+</tbody>
+</table>
+<p>Igualmente se puede hacer uso de la regla de riesgo mínimo que establece tres supuestos que difícilmente se cumplen.</p>
+<p>La lógica del VP viene dada por la fórmula:
+<span class="arithmatex">\(<span class="arithmatex">\(VP = X_0 + \sum_{t=1}^{n} \frac{X_t}{(1+i)^t}\)</span>\)</span>
+Donde:
+<span class="arithmatex">\(X_0\)</span> = Inversión Inicial
+<span class="arithmatex">\(X_t\)</span> = Flujo de efectivo neto del periodo <span class="arithmatex">\(t\)</span>
+<span class="arithmatex">\(n\)</span> = Número de periodos de vida del proyecto
+<span class="arithmatex">\(i\)</span> = Tasa de interés</p>
+<p>Al evaluar proyectos con el VP se recomienda que se calcule con una tasa de interés superior a la Tasa de Interés de Oportunidad (TIO o la tasa más alta que un inversionista sacrifica con el objeto de realizar un proyecto), con el fin de tener un margen de seguridad para cubrir ciertos riesgos, tales como liquidez, efectos inflacionarios o desviaciones que no se tengan previstas.</p>
+<p><strong>Ejemplo</strong>: Para realizar un proyecto se debe invertir 750.000 BsF, este monto puede incrementarse al final de un año en 1.500.000 BsF. Si la tasa de interés de oportunidad TIO es de 30%, se quiere saber si es aconsejable realizar la inversión.</p>
+<p>Una forma de analizar este proyecto es situar en una línea de tiempo los ingresos y egresos y trasladarlos posteriormente al valor presente, utilizando una tasa de interés del 30%. Tal como se muestra en la figura ubicada a la derecha.</p>
+<p><img alt="Diagrama de línea de tiempo que muestra un flujo de caja para un proyecto de inversión: a la izquierda, una flecha apunta desde 750.000 BsF (egreso inicial) en el año 0 hacia la derecha, donde se indica un ingreso de 1.500.000 BsF al final del año 1. Encima de la flecha se muestra una tasa de interés del 30 por ciento. El entorno es un esquema financiero simple, sin elementos decorativos. El tono es informativo y neutral. El texto en la imagen es: EGRESOS 750.000 BsF, INGRESOS 1.500.000 BsF, 30 por ciento, 0 AÑO, 1 AÑO." src="../assets/F1U5P30A.svg" /></p>
+<p>Si se utiliza el signo negativo para los egresos y el signo positivo para los ingresos se tiene:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+VP &amp;= -750.000 + \frac{1.500.000}{(1+0.30)^1}\\
+VP &amp;= 403.846,15
+\end{aligned}
+\]</div>
+<p>Como el VP calculado es mayor que cero, lo más recomendable sería aceptar el proyecto, pero se debe tener en cuenta que este es solo el análisis matemático y que también existen otros factores que pueden influir en la decisión, como el riesgo inherente al proyecto, el entorno social, político o a la misma naturaleza que circunda el proyecto, por ello la decisión debe tomarse con mucho tacto.</p>
+<h3 id="atencion">ATENCIÓN</h3>
+<p>Para evaluar las alternativas se le asigna una valoración cuantitativa o cualitativa a cada una de ellas, que represente sus consecuencias respecto a cada objetivo considerando las preferencias del decisor, todo ello con el objeto de lograr una solución satisfactoria o solución factible cuyos resultados satisfacen al decisor. Si la solución no es completamente satisfactoria, el proceso puede volver a etapas anteriores mediante la retroalimentación del proceso.</p>
+<hr />
+<h3 id="consulta-en-la-web">CONSULTA EN LA WEB</h3>
+<ul>
+<li><strong>Preferencia del decisor</strong></li>
+</ul>
+<p><a href="https://web.archive.org/web/20070630053433/http://www.uv.es/asepuma/V/16.pdf">http://www.uv.es/asepuma/V/16.pdf</a></p>
+<ul>
+<li><strong>Decisiones bajo incertidumbre</strong> </li>
+</ul>
+<p><a href="https://archive.org/search?query=M%C3%83%C2%A9todos+cuantitativos+para+los+negocios">http://www.virtual.unal.edu.co/cursos/ingenieria/2001394/docs_curso/capitulo3/leccion3_1.htm</a></p>
+<ul>
+<li><strong>Existencia de reglas de decisión con mínimo riesgo</strong> </li>
+</ul>
+<p><a href="https://dmle.icmat.es/pdf/TESTOP_1981_32_01_03.pdf">http://dmle.cindoc.csic.es/pdf/TESTOP_1981_32_01_03.pdf</a></p>
+<ul>
+<li><strong>Comparación entre distintos criterios de decisión (VAN, TIR y PRI)</strong> </li>
+</ul>
+<p><a href="https://web.archive.org/web/20221208141055/https://pablolledo.com/content/articulos/03-03-07-Criterios-decision-Lledo.PDF">http://www.masconsulting.com.ar/Documentos/articulos%20pdf/03-03-07%20Criterios%20decision%20-%20Lledo.PDF</a></p>
+<ul>
+<li><strong>Valor esperado</strong></li>
+</ul>
+<p><a href="https://web.archive.org/web/20220419002802/https://thales.cica.es/rd/Recursos/rd99/ed99-0191-03/valoresp.htm">http://thales.cica.es/rd/Recursos/rd99/ed99-0191-03/valoresp.htm</a></p>
+<h3 id="ejemplo">EJEMPLO</h3>
+<p>Para resolver este ejemplo se tomará como base la información proporcionada en el ejemplo de la Unidad 1.</p>
+<p>Es por ello que, de acuerdo al rendimiento obtenido, el decisor debe decidir entre dos alternativas:</p>
+<p><span class="arithmatex">\(A_1\)</span> = Comprar la parcela en A</p>
+<p><span class="arithmatex">\(A_2\)</span> = Comprar la parcela en B</p>
+<p>Además, se debe tomar en consideración que, adicionalmente a la compra de la parcela, se hará una inversión en la construcción del hotel equivalente a 165 millones de BsF en A y 159 millones de BsF en B, y cancelar los costos estimados mensuales a generarse en relación a transporte, impuestos y mano de obra, según lo que se muestra a continuación (las cantidades aparecen expresadas en BsF x <span class="arithmatex">\(10^3\)</span>).</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Gastos mensuales</th>
+<th style="text-align: center;">Parcela en A</th>
+<th style="text-align: center;">Parcela en B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Transporte</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;">12</td>
+</tr>
+<tr>
+<td style="text-align: left;">Impuestos</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">23</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mano de obra</td>
+<td style="text-align: center;">26</td>
+<td style="text-align: center;">14</td>
+</tr>
+</tbody>
+</table>
+<p>Los ingresos anuales estimados para el hotel son 1.000 millones de BsF, en el caso de llenar todas las plazas en temporada alta, es decir, representa el 100% del ingreso.</p>
+<p>Igualmente, se ha estimado que el alquiler de las habitaciones será la presentada a continuación, de acuerdo con la demanda por temporada y sus respectivas probabilidades de ocurrencia, para los próximos 2 años:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Demanda</th>
+<th style="text-align: center;">Porcentaje sobre la producción total</th>
+<th style="text-align: center;">Probabilidad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Alta</td>
+<td style="text-align: center;">100%</td>
+<td style="text-align: center;">0.3</td>
+</tr>
+<tr>
+<td style="text-align: left;">Media</td>
+<td style="text-align: center;">75%</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td style="text-align: left;">Baja</td>
+<td style="text-align: center;">50%</td>
+<td style="text-align: center;">0.2</td>
+</tr>
+</tbody>
+</table>
+<p>Partiendo de la demanda que se proyecta para los próximos años y las probabilidades asociadas, los resultados considerados son los siguientes:</p>
+<p><span class="arithmatex">\(R_1\)</span>: Se construye en el lugar A y la demanda es alta.</p>
+<p><span class="arithmatex">\(R_2\)</span>: Se construye en el lugar A y la demanda es media.</p>
+<p><span class="arithmatex">\(R_3\)</span>: Se construye en el lugar A y la demanda es baja.</p>
+<p><span class="arithmatex">\(R_4\)</span>: Se construye en el lugar B y la demanda es alta.</p>
+<p><span class="arithmatex">\(R_5\)</span>: Se construye en el lugar B y la demanda es media.</p>
+<p><span class="arithmatex">\(R_6\)</span>: Se construye en el lugar B y la demanda es baja.</p>
+<p>De acuerdo con lo anterior, se requiere aplicar el <strong>Criterio del Valor Presente</strong>, para determinar la mejor estrategia a seguir considerando una tasa del 30% anual para el cálculo de los beneficios netos anuales en sus valores equivalentes.</p>
+<p>A partir de la información proporcionada, se considera el total de los costos mensuales a incurrir en el hotel por cada concepto, dependiendo del lugar que se elija. Por otro lado, los costos anuales estarían representados por el resultado de <span class="arithmatex">\(C \cdot 12\)</span>, donde <span class="arithmatex">\(C\)</span> es el total del costo mensual del lugar. Aplicando esta fórmula, se obtiene el resumen de los costos totales (mensuales y anuales) (Las cantidades aparecen expresadas en BsF x <span class="arithmatex">\(10^3\)</span>).</p>
+<table>
+<thead>
+<tr>
+<th>Costos</th>
+<th style="text-align: center;">Parcela A</th>
+<th style="text-align: center;">Parcela B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Transporte</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;">12</td>
+</tr>
+<tr>
+<td>Impuestos</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">23</td>
+</tr>
+<tr>
+<td>Mano de obra</td>
+<td style="text-align: center;">22</td>
+<td style="text-align: center;">14</td>
+</tr>
+<tr>
+<td>Costos totales mensuales <span class="arithmatex">\((\sum \mathrm{costos})\)</span></td>
+<td style="text-align: center;">55</td>
+<td style="text-align: center;">49</td>
+</tr>
+<tr>
+<td>Costos totales anuales <span class="arithmatex">\((\sum \mathrm{costos \cdot 12})\)</span></td>
+<td style="text-align: center;">660</td>
+<td style="text-align: center;">588</td>
+</tr>
+</tbody>
+</table>
+<p>Las alternativas iniciales con los estados de la naturaleza según las temporadas consideradas, se muestran a continuación:</p>
+<table>
+<thead>
+<tr>
+<th>Alternativas</th>
+<th>E1= Demanda alta</th>
+<th>E2= Demanda media</th>
+<th>E3= Demanda baja</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>P(E1)=0.3</td>
+<td>P(E2)=0.5</td>
+<td>P(E3)=0.2</td>
+</tr>
+<tr>
+<td>A1</td>
+<td>1000-660=340</td>
+<td>750-660=90</td>
+<td>500-660=-160</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>1000-588=412</td>
+<td>750-588=162</td>
+<td>500-588=-88</td>
+</tr>
+</tbody>
+</table>
+<p>En forma general, estos resultados se pueden representar gráficamente haciendo uso del siguiente árbol de decisión:</p>
+<pre class="mermaid"><code>---
+    config:
+        theme: neutral
+--- 
+graph LR
+%% nodos de decisión
+A@{shape: rect, label: " "}
+%% nodos de incertidumbre
+B@{shape: junction}
+C@{shape: junction}
+%% nodos terminales
+E@{shape: sm-circ}
+D@{shape: sm-circ}
+E@{shape: sm-circ}
+F@{shape: sm-circ}
+G@{shape: sm-circ}
+H@{shape: sm-circ}
+I@{shape: sm-circ}
+%% nodos de texto
+t1@{shape: text, label: "340"}
+t2@{shape: text, label: "90"}
+t3@{shape: text, label: "-160"}
+t4@{shape: text, label: "412"}
+t5@{shape: text, label: "162"}
+t6@{shape: text, label: "-88"}
+
+%% Árbol de decisión
+subgraph "Árbol de decisión"
+direction LR
+A ---|"A₁"| B 
+A ---|"A₂"| C
+B ---|"θ₁  0,3"| D
+B ---|"θ₂ 0,5"| E
+B ---|"θ₃ 0,2"| F
+C ---|"θ₁  0,3"| G
+C ---|"θ₂ 0,5"| H
+C ---|"θ₃ 0,2"| I
+D~~~t1
+E~~~t2
+F~~~t3
+G~~~t4
+H~~~t5
+I~~~t6
+end</code></pre>
+<p>Igualmente puede ser representado para cada resultado de la siguiente manera:
+<img alt="Diagrama que muestra seis líneas de tiempo de flujos de caja para las alternativas de inversión hotelera A y B bajo diferentes escenarios de demanda. Cada línea de tiempo es una línea horizontal marcada con los años 0, 1 y 2, con una flecha vertical en el año 0 que indica la inversión inicial (165 para A, 159 para B). Para cada escenario, el flujo neto anual se muestra sobre los años 1 y 2: 340 para demanda alta en A, 90 para demanda media en A, menos 160 para demanda baja en A, 412 para demanda alta en B, 162 para demanda media en B, menos 88 para demanda baja en B." src="../assets/F3U5P34A.svg" /></p>
+<p>Para calcular el Valor Presente (VP), se aplicará la fórmula:
+<span class="arithmatex">\(<span class="arithmatex">\(VP = X_0 + \sum_{t=1}^{n} \frac{X_t}{(1+i)^t}\)</span>\)</span></p>
+<p>Sin embargo, antes de realizar dicho cálculo se representará el flujo de fondo, considerando el tiempo estimado (2 años), de la siguiente manera:</p>
+<table>
+<thead>
+<tr>
+<th>Alternativa</th>
+<th>Año 0</th>
+<th>E1</th>
+<th>E2</th>
+<th>E3</th>
+<th>E4</th>
+<th>E5</th>
+<th>E6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>-165</td>
+<td>340</td>
+<td>90</td>
+<td>-160</td>
+<td>-159</td>
+<td>-159</td>
+<td>-159</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>-159</td>
+<td>412</td>
+<td>162</td>
+<td>-88</td>
+<td>412</td>
+<td>162</td>
+<td>-88</td>
+</tr>
+</tbody>
+</table>
+<p>Para aplicar la fórmula de VP, donde <span class="arithmatex">\(n=2\)</span> e <span class="arithmatex">\(i=30\%\)</span>, el flujo de fondo representará la variable <span class="arithmatex">\(X_t\)</span>, cuyo valor cambiará de acuerdo al tiempo, alternativa y estados de la naturaleza. De acuerdo a ello, se tiene:
+<span class="arithmatex">\(<span class="arithmatex">\(VP = X_0 + \frac{X_1}{(1+0.30)^1} + \frac{X_2}{(1+0.30)^2}\)</span>\)</span></p>
+<p>Aplicando esta fórmula a cada uno de los resultados, se tienen los siguientes cálculos (las cantidades aparecen expresadas en BsF x <span class="arithmatex">\(10^3\)</span>):</p>
+<p><span class="arithmatex">\(VP(R_1) = -165 + \frac{340}{(1+0.30)^1} + \frac{340}{(1+0.30)^2} = -165 + 261.54 + 201.18 = 297.72\)</span> (Se construye en el lugar A y la demanda es alta)</p>
+<p><span class="arithmatex">\(VP(R_2) = -165 + \frac{90}{(1+0.30)^1} + \frac{90}{(1+0.30)^2} = -165 + 69.23 + 53.25 = -42.51\)</span> (Se construye en el lugar A y la demanda es media)</p>
+<p><span class="arithmatex">\(VP(R_3) = -165 - \frac{160}{(1+0.30)^1} - \frac{160}{(1+0.30)^2} = -165 - 123.08 - 94.67 = -382.75\)</span> (Se construye en el lugar A y la demanda es baja)</p>
+<p><span class="arithmatex">\(VP(R_4) = -159 + \frac{412}{(1+0.30)^1} + \frac{412}{(1+0.30)^2} = -159 + 316.92 + 243.78 = 401.71\)</span> (Se construye en el lugar B y la demanda es alta)</p>
+<p><span class="arithmatex">\(VP(R_5) = -159 + \frac{162}{(1+0.30)^1} + \frac{162}{(1+0.30)^2} = -159 + 124.62 + 95.86 = 61.47\)</span> (Se construye en el lugar B y la demanda es media)</p>
+<p><span class="arithmatex">\(VP(R_6) = -159 - \frac{88}{(1+0.30)^1} - \frac{88}{(1+0.30)^2} = -159 - 67.69 - 52.07 = -278.76\)</span> (Se construye en el lugar B y la demanda es baja)</p>
+<p>Estos resultados pueden ser presentados de la siguiente manera:</p>
+<ol>
+<li><strong>A través de tablas</strong>:</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Resultado</th>
+<th style="text-align: center;">Valor Presente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_1\)</span></td>
+<td style="text-align: center;">297.72</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_2\)</span></td>
+<td style="text-align: center;">-42.51</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_3\)</span></td>
+<td style="text-align: center;">-382.75</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_4\)</span></td>
+<td style="text-align: center;">401.71</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_5\)</span></td>
+<td style="text-align: center;">61.47</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(R_6\)</span></td>
+<td style="text-align: center;">-278.76</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li><strong>A través de un árbol de decisión</strong>:</li>
+</ol>
+<pre class="mermaid"><code>---
+config:
+    theme: neutral
+---
+flowchart LR
+%% nodos de decisión
+A@{shape: rect, label: " "}
+%%nodos de incertidumbre
+B@{shape: junction}
+C@{shape: junction}
+%% nodos terminales
+D@{shape: sm-circ}
+E@{shape: sm-circ}
+F@{shape: sm-circ}
+G@{shape: sm-circ}
+H@{shape: sm-circ}
+I@{shape: sm-circ}
+
+%% nodos de texto
+t1@{shape: text, label: "297,72"};
+t2@{shape: text, label: "-42,51"};
+t3@{shape: text, label: "-382,75"};
+t4@{shape: text, label: "401,71"};
+t5@{shape: text, label: "61,47"};
+t6@{shape: text, label: "-278,76"};
+%% Árbol de decisión
+subgraph "Árbol de decisión"
+direction LR    
+A --$$A_1$$--&gt; B
+A --$$A_2$$--&gt; C
+B --$$\theta_1 \quad 0,3$$--&gt; D
+B --$$\theta_1 \quad 0,5$$--&gt; E
+B --$$\theta_1 \quad 0,2$$--&gt; F
+C --$$\theta_1 \quad 0,3$$--&gt; G
+C --$$\theta_1 \quad 0,5$$--&gt; H
+C --$$\theta_1 \quad 0,2$$--&gt; I
+D~~~t1
+E~~~t2
+F~~~t3
+G~~~t4
+H~~~t5
+I~~~t6
+end</code></pre>
+<p>Para precisar cuál es la mejor alternativa se debe calcular el valor esperado para cada una de ellas, tomando en cuenta las probabilidades de ocurrencia de cada estado de la naturaleza especificados anteriormente:</p>
+<p><span class="arithmatex">\(P(E_1) = 0.3\)</span>, <span class="arithmatex">\(P(E_2) = 0.5\)</span>, <span class="arithmatex">\(P(E_3) = 0.2\)</span></p>
+<p>De acuerdo con ello, se tienen los siguientes cálculos:</p>
+<p><span class="arithmatex">\(\begin{aligned}
+E[A_1] &amp;= P(E_1) \cdot VP(R_1) + P(E_2) \cdot VP(R_2) + P(E_3) \cdot VP(R_3) \\
+&amp;= 0.3 \cdot 297.72 + 0.5 \cdot (-42.51) + 0.2 \cdot (-382.75) \\
+&amp;= 89.32 - 21.25 - 76.55 = -8.48
+\end{aligned}\)</span></p>
+<p><span class="arithmatex">\(\begin{aligned}
+E[A_2] &amp;= P(E_1) \cdot VP(R_4) + P(E_2) \cdot VP(R_5) + P(E_3) \cdot VP(R_6)\\
+&amp;= 0.3 \cdot 401.71 + 0.5 \cdot 61.47 + 0.2 \cdot (-278.76)\\
+&amp;= 120.51 + 30.73 - 55.75 = 95.50
+\end{aligned}\)</span></p>
+<p>El valor esperado que debe ser seleccionado es aquel donde el valor del resultado obtenido, una vez aplicada la fórmula, sea positivo. De acuerdo con este planteamiento, se puede observar que como <span class="arithmatex">\(E[A_2] &gt; E[A_1]\)</span>, entonces se debe seleccionar la alternativa <span class="arithmatex">\(A_2\)</span>, es decir, comprar la parcela para construir el hotel en B.</p>
+<hr />
+<h3 id="consultas-en-otros-libros">CONSULTAS EN OTROS LIBROS</h3>
+<p>Para complementar la información utilizada hasta el momento, solicite en la Sala de Recursos Múltiples/Biblioteca de su Centro Local el libro "Investigación de Operaciones". Año de publicación 1995. <span class="arithmatex">\(5^a\)</span> Edición. Autor: Hamdy A. Taha. Editorial: Alfaomega. En este libro consulte el Capítulo 12 "Teoría de Decisiones y juegos", específicamente el punto 12.1 relacionado con las decisiones con riesgo, página 482.</p>
+<hr />
+<h3 id="ejercicio-de-autoevaluacion">EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p>El planteamiento del presente ejercicio de autoevaluación es continuación del enunciado propuesto como ejercicio de autoevaluación en la Unidad 1. Es por ello que para el desarrollo del mismo se considerarán los resultados obtenidos anteriormente. Se sugiere la resolución de la primera parte del problema en dicha unidad.</p>
+<p>Los gastos (expresados en BsF x <span class="arithmatex">\(10^4\)</span>) que se generarán una vez adquirido el terreno para la construcción de la nueva dependencia de una empresa, son los siguientes:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Gastos</th>
+<th style="text-align: center;">A</th>
+<th style="text-align: center;">B</th>
+<th style="text-align: center;">C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Precio del terreno</td>
+<td style="text-align: center;">90</td>
+<td style="text-align: center;">80</td>
+<td style="text-align: center;">85</td>
+</tr>
+<tr>
+<td style="text-align: left;">Costo de transporte</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">20</td>
+</tr>
+<tr>
+<td style="text-align: left;">Impuestos locales</td>
+<td style="text-align: center;">28</td>
+<td style="text-align: center;">37</td>
+<td style="text-align: center;">24</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mano de obra</td>
+<td style="text-align: center;">30</td>
+<td style="text-align: center;">28</td>
+<td style="text-align: center;">15</td>
+</tr>
+</tbody>
+</table>
+<p>Por otra parte, se ha buscado información acerca de la demanda, precios y ganancias, y se ha concluido que se podrían presentar tres tipos de demanda: alta, media y baja. De acuerdo con ello y según proyecciones hechas para los próximos 3 años, se han estimado los siguientes ingresos (en porcentajes):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Demanda</th>
+<th style="text-align: center;">Porcentaje (según ingreso total)</th>
+<th style="text-align: center;">Probabilidad según demanda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Alta</td>
+<td style="text-align: center;">100%</td>
+<td style="text-align: center;">0.3</td>
+</tr>
+<tr>
+<td style="text-align: left;">Media</td>
+<td style="text-align: center;">80%</td>
+<td style="text-align: center;">0.5</td>
+</tr>
+<tr>
+<td style="text-align: left;">Baja</td>
+<td style="text-align: center;">50%</td>
+<td style="text-align: center;">0.2</td>
+</tr>
+</tbody>
+</table>
+<p>Aplicando el criterio del <strong>Valor Presente</strong>, determine la mejor estrategia a seguir. Considere una tasa del 30% anual para el cálculo de los beneficios netos anuales en sus valores equivalentes. (Se sugiere realizar el flujo de fondos para visualizar mejor los ingresos y egresos de cada año).</p>
+<hr />
+<h3 id="ejercicios-propuestos">EJERCICIOS PROPUESTOS</h3>
+<ol>
+<li>Con el objeto de contar con definiciones claras para el estudio de la unidad y partiendo de las lecturas realizadas, con la ayuda del diccionario, la bibliografía recomendada y/o realizando búsquedas en Internet, defina con sus propias palabras los conceptos más relevantes estudiados en esta unidad, como son: <strong>preferencias del decisor</strong>, <strong>preferencias al valor</strong>, <strong>preferencias temporales</strong>, <strong>criterios o índices de comparación de alternativas</strong>.</li>
+<li>Realice un gráfico en el cual se representen los pasos que se deben seguir para aplicar los criterios de valoración y asignación de valores a un problema de decisión considerando sus elementos y características, de manera de complementar los conceptos manejados y definidos en la actividad 1.</li>
+<li>Intercambie los conceptos y ejemplos obtenidos en los puntos anteriores con su grupo de estudio, con el propósito de aclarar cualquier duda que pueda existir a partir de la retroalimentación.</li>
+<li>Considerando las especificaciones del trabajo práctico a resolver, identifique los elementos solicitados, tomando como base el ejemplo y el ejercicio de autoevaluación aquí presentados.</li>
+</ol>
+<p>Tome nota de las dudas que no haya podido resolver hasta el momento y consulte al asesor de su Centro Local.</p>
+<h3 id="respuesta-del-ejercicio-de-autoevaluacion">RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p>Las alternativas, estados de la naturaleza y resultados posibles fueron identificadas como parte de la resolución del ejercicio de autoevaluación de la Unidad I.</p>
+<p><strong>Estimado de costos mensuales y anuales (expresados en BsF x <span class="arithmatex">\(10^3\)</span>)</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Costos</th>
+<th style="text-align: left;">A</th>
+<th style="text-align: left;">B</th>
+<th style="text-align: left;">C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Transporte</td>
+<td style="text-align: left;">25</td>
+<td style="text-align: left;">20</td>
+<td style="text-align: left;">20</td>
+</tr>
+<tr>
+<td style="text-align: left;">Impuestos</td>
+<td style="text-align: left;">28</td>
+<td style="text-align: left;">37</td>
+<td style="text-align: left;">24</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mano de obra</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">28</td>
+<td style="text-align: left;">15</td>
+</tr>
+<tr>
+<td style="text-align: left;">Costos totales mensuales</td>
+<td style="text-align: left;">83</td>
+<td style="text-align: left;">85</td>
+<td style="text-align: left;">59</td>
+</tr>
+<tr>
+<td style="text-align: left;">Costos totales anuales</td>
+<td style="text-align: left;">996</td>
+<td style="text-align: left;">1020</td>
+<td style="text-align: left;">708</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resultados por alternativas y estados de la naturaleza</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Alternativas</th>
+<th style="text-align: left;"><span class="arithmatex">\(E_1\)</span>= Demanda Alta <span class="arithmatex">\(P(E_1)\)</span> = 0.3</th>
+<th style="text-align: left;"><span class="arithmatex">\(E_2\)</span>=Demanda Media <span class="arithmatex">\(P(E_2)\)</span> = 0.5</th>
+<th style="text-align: left;"><span class="arithmatex">\(E_3\)</span>= Demanda Baja <span class="arithmatex">\(P(E_3)\)</span> = 0.2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(A_1\)</span></td>
+<td style="text-align: left;">1050 - 996 = 54</td>
+<td style="text-align: left;">840 - 996 = -156</td>
+<td style="text-align: left;">525 - 996 = -471</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(A_2\)</span></td>
+<td style="text-align: left;">1050 - 1020 = 30</td>
+<td style="text-align: left;">840 - 1020 = -180</td>
+<td style="text-align: left;">525 - 1020 = -495</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(A_3\)</span></td>
+<td style="text-align: left;">1050 - 708 = 342</td>
+<td style="text-align: left;">840 - 708 = 132</td>
+<td style="text-align: left;">525 - 708 = -183</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Flujo neto de fondos en el tiempo</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Año</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_1\)</span> (<span class="arithmatex">\(E_1\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_1\)</span> (<span class="arithmatex">\(E_2\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_1\)</span> (<span class="arithmatex">\(E_3\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_2\)</span> (<span class="arithmatex">\(E_1\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_2\)</span> (<span class="arithmatex">\(E_2\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_2\)</span> (<span class="arithmatex">\(E_3\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_3\)</span> (<span class="arithmatex">\(E_1\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_3\)</span> (<span class="arithmatex">\(E_2\)</span>)</th>
+<th style="text-align: left;"><span class="arithmatex">\(A_3\)</span> (<span class="arithmatex">\(E_3\)</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">-90</td>
+<td style="text-align: left;">-90</td>
+<td style="text-align: left;">-90</td>
+<td style="text-align: left;">-80</td>
+<td style="text-align: left;">-80</td>
+<td style="text-align: left;">-80</td>
+<td style="text-align: left;">-85</td>
+<td style="text-align: left;">-85</td>
+<td style="text-align: left;">-85</td>
+</tr>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">54</td>
+<td style="text-align: left;">-156</td>
+<td style="text-align: left;">-471</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">-180</td>
+<td style="text-align: left;">-495</td>
+<td style="text-align: left;">342</td>
+<td style="text-align: left;">132</td>
+<td style="text-align: left;">-183</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">54</td>
+<td style="text-align: left;">-156</td>
+<td style="text-align: left;">-471</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">-180</td>
+<td style="text-align: left;">-495</td>
+<td style="text-align: left;">342</td>
+<td style="text-align: left;">132</td>
+<td style="text-align: left;">-183</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">54</td>
+<td style="text-align: left;">-156</td>
+<td style="text-align: left;">-471</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">-180</td>
+<td style="text-align: left;">-495</td>
+<td style="text-align: left;">342</td>
+<td style="text-align: left;">132</td>
+<td style="text-align: left;">-183</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">54</td>
+<td style="text-align: left;">-156</td>
+<td style="text-align: left;">-471</td>
+<td style="text-align: left;">30</td>
+<td style="text-align: left;">-180</td>
+<td style="text-align: left;">-495</td>
+<td style="text-align: left;">342</td>
+<td style="text-align: left;">132</td>
+<td style="text-align: left;">-183</td>
+</tr>
+</tbody>
+</table>
+<p>Aplicando la fórmula de valor presente se tiene:</p>
+<div class="arithmatex">\[VP = X_0 + \sum_{t=1}^{4} \frac{X_t}{(1+0.30)^t}\]</div>
+<p><strong><span class="arithmatex">\(R_1\)</span>: Se construye en el lugar A y la demanda es alta.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_1) &amp;= -90 + \frac{54}{(1+0.30)^1} + \frac{54}{(1+0.30)^2} + \frac{54}{(1+0.30)^3} + \frac{54}{(1+0.30)^4}\\
+VP(R_1) &amp;= -90 + 41.54 + 31.95 + 24.57 + 18.90 = 26.97
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa A en el escenario de demanda alta. Una flecha vertical en el año 0 indica un egreso inicial de 90, seguida de cuatro flujos positivos de 54 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 90, 54, 1, 2, 3, 4." src="../assets/GU5P41A.svg" /></p>
+<p><strong><span class="arithmatex">\(R_2\)</span>: Se construye en el lugar A y la demanda es media.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_2) &amp;= -90 - \frac{156}{(1+0.30)^1} - \frac{156}{(1+0.30)^2} - \frac{156}{(1+0.30)^3} - \frac{156}{(1+0.30)^4}\\
+VP(R_2) &amp;= -90 - 120.00 - 92.31 - 71.01 - 54.62 = -427.94
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa A en el escenario de demanda media. Una flecha vertical en el año 0 indica un egreso inicial de 90, seguida de cuatro flujos negativos de 156 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 90, 156, 1, 2, 3, 4." src="../assets/GU5P41B.svg" /></p>
+<p><strong><span class="arithmatex">\(R_3\)</span>: Se construye en el lugar A y la demanda es baja.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_3) &amp;= -90 - \frac{471}{(1+0.30)^1} - \frac{471}{(1+0.30)^2} - \frac{471}{(1+0.30)^3} - \frac{471}{(1+0.30)^4}\\
+VP(R_3) &amp;= -90 - 362.31 - 278.69 - 214.38 - 164.91 = -1110.29
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa A en el escenario de demanda baja. Una flecha vertical en el año 0 indica un egreso inicial de 90, seguida de cuatro flujos negativos de 471 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 90, 471, 1, 2, 3, 4." src="../assets/GU5P42A.svg" /></p>
+<p><strong><span class="arithmatex">\(R_4\)</span>: Se construye en el lugar B y la demanda es alta.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+    VP(R_4) &amp;= -80 + \frac{30}{(1+0.30)^1} + \frac{30}{(1+0.30)^2} + \frac{30}{(1+0.30)^3} + \frac{30}{(1+0.30)^4}\\
+    VP(R_4) &amp;= -80 + 23.08 + 17.75 + 13.65 + 10.50 = -15.02
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de línea de tiempo financiera para la alternativa B en el escenario de demanda alta. Una línea horizontal está marcada con los años 0, 1, 2, 3 y 4. En el año 0, una flecha hacia abajo indica un egreso inicial de 80. En los años 1 a 4, flechas hacia arriba muestran ingresos de 30 cada año. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 80, 30, 1, 2, 3, 4. El tono es neutral e informativo." src="../assets/GU5P42B.svg" /></p>
+<p><strong><span class="arithmatex">\(R_5\)</span>: Se construye en el lugar B y la demanda es media.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_5) &amp;= -80 - \frac{180}{(1+0.30)^1} - \frac{180}{(1+0.30)^2} - \frac{180}{(1+0.30)^3} - \frac{180}{(1+0.30)^4}\\  
+VP(R_5) &amp;= -80 - 138.46 - 106.50 - 81.92 - 63.02 = -469.90
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa B en el escenario de demanda media. Una flecha vertical en el año 0 indica un egreso inicial de 80, seguida de cuatro flujos negativos de 180 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 80, 180, 1, 2, 3, 4." src="../assets/GU5P42C.svg" /></p>
+<p><strong><span class="arithmatex">\(R_6\)</span>: Se construye en el lugar B y la demanda es baja.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_6) &amp;= -80 - \frac{495}{(1+0.30)^1} - \frac{495}{(1+0.30)^2} - \frac{495}{(1+0.30)^3} - \frac{495}{(1+0.30)^4}\\
+VP(R_6) &amp;= -80 - 380.77 - 292.89 - 225.31 - 173.31 = -1152.28
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa B en el escenario de demanda baja. Una flecha vertical en el año 0 indica un egreso inicial de 80, seguida de cuatro flujos negativos de 495 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 80, 495, 1, 2, 3, 4." src="../assets/GU5P43A.svg" /></p>
+<p><strong><span class="arithmatex">\(R_7\)</span>: Se construye en el lugar C y la demanda es alta.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_7) &amp;= -85 + \frac{342}{(1+0.30)^1} + \frac{342}{(1+0.30)^2} + \frac{342}{(1+0.30)^3} + \frac{342}{(1+0.30)^4}\\ VP(R_7) &amp;= -85 + 263.08 + 202.36 + 155.66 + 119.74 = 655.84
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa C en el escenario de demanda alta. Una flecha vertical en el año 0 indica un egreso inicial de 85, seguida de cuatro flujos positivos de 342 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 85, 342, 1, 2, 3, 4." src="../assets/GU5P43B.svg" /></p>
+<p><strong><span class="arithmatex">\(R_8\)</span>: Se construye en el lugar C y la demanda es media.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_8) &amp;= -85 + \frac{132}{(1+0.30)^1} + \frac{132}{(1+0.30)^2} + \frac{132}{(1+0.30)^3} + \frac{132}{(1+0.30)^4}\\ VP(R_8) &amp;= -85 + 101.54 + 78.10 + 60.08 + 46.21 = 200.93
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa C en el escenario de demanda alta. Una flecha vertical en el año 0 indica un egreso inicial de 85, seguida de cuatro flujos positivos de 342 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 85, 342, 1, 2, 3, 4." src="../assets/GU5P43C.svg" /></p>
+<p><strong><span class="arithmatex">\(R_9\)</span>: Se construye en el lugar C y la demanda es baja.</strong></p>
+<p><span class="arithmatex">\(\begin{aligned}
+VP(R_9) &amp;= -85 - \frac{183}{(1+0.30)^1} - \frac{183}{(1+0.30)^2} - \frac{183}{(1+0.30)^3} - \frac{183}{(1+0.30)^4}\\ VP(R_9) &amp;= -85 - 140.77 - 108.28 - 83.30 - 64.07 = -481.42
+\end{aligned}\)</span></p>
+<p><img alt="Diagrama de líneas de tiempo que representa el flujo de caja para la alternativa C en el escenario de demanda media. Una flecha vertical en el año 0 indica un egreso inicial de 85, seguida de cuatro flujos positivos de 132 en los años 1, 2, 3 y 4. El entorno es un esquema financiero sencillo, sin elementos decorativos. El texto en la imagen es: 85, 132, 1, 2, 3, 4." src="../assets/GU5P44A.svg" /></p>
+<p>Los resultados obtenidos una vez calculado el valor presente, son los siguientes:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">RESULTADO</th>
+<th style="text-align: left;">VALOR PRESENTE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_1\)</span></td>
+<td style="text-align: left;">26.97</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_2\)</span></td>
+<td style="text-align: left;">-427.94</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_3\)</span></td>
+<td style="text-align: left;">-1110.29</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_4\)</span></td>
+<td style="text-align: left;">-15.02</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_5\)</span></td>
+<td style="text-align: left;">-469.90</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_6\)</span></td>
+<td style="text-align: left;">-1152.28</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_7\)</span></td>
+<td style="text-align: left;">655.84</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_8\)</span></td>
+<td style="text-align: left;">200.93</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="arithmatex">\(R_9\)</span></td>
+<td style="text-align: left;">-481.42</td>
+</tr>
+</tbody>
+</table>
+<p>Para seleccionar la mejor alternativa, se calcula el valor esperado para cada una, tomando en cuenta además las probabilidades de ocurrencia de los estados de la naturaleza:</p>
+<div class="arithmatex">\[P(E_1) = 0.3, \quad P(E_2) = 0.5, \quad P(E_3) = 0.2\]</div>
+<div class="arithmatex">\[
+\begin{aligned}
+E[A_1] &amp;= P(E_1) \cdot VP(R_1) + P(E_2) \cdot VP(R_2) + P(E_3) \cdot VP(R_3)\\
+E[A_1] &amp;= 0.3 \cdot 26.97 + 0.5 \cdot (-427.94) + 0.2 \cdot (-1110.29)\\
+E[A_1] &amp;= 8.09 - 213.97 - 222.06 = -427.94
+\end{aligned}
+\]</div>
+<div class="arithmatex">\[
+\begin{aligned}
+E[A_2] &amp;= P(E_1) \cdot VP(R_4) + P(E_2) \cdot VP(R_5) + P(E_3) \cdot VP(R_6)\\
+E[A_2] &amp;= 0.3 \cdot (-15.02) + 0.5 \cdot (-469.90) + 0.2 \cdot (-1152.28)\\
+E[A_2] &amp;= -4.51 - 234.95 - 230.46 = -469.92
+\end{aligned}
+\]</div>
+<div class="arithmatex">\[
+\begin{aligned}
+E[A_3] &amp;= P(E_1) \cdot VP(R_7) + P(E_2) \cdot VP(R_8) + P(E_3) \cdot VP(R_9)\\
+E[A_3] &amp;= 0.3 \cdot 655.84 + 0.5 \cdot 200.93 + 0.2 \cdot (-481.42)\\
+E[A_3] &amp;= 196.75 + 100.47 - 96.28 = 200.94
+\end{aligned}
+\]</div>
+<p>Se puede observar que como <span class="arithmatex">\(E[A_3] &gt; E[A_1] &gt; E[A_2]\)</span>, entonces la mejor alternativa es <span class="arithmatex">\(A_3\)</span>, lo que es lo mismo, construir la nueva dependencia de la empresa en el lugar C.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.footnote.tooltips"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../javascripts/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

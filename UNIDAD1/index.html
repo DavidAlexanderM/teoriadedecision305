@@ -1,0 +1,1183 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://teoriadedecision.github.io/guia-instruccional/UNIDAD1/">
+      
+      
+        <link rel="prev" href="../MODULOI/">
+      
+      
+        <link rel="next" href="../MODULOII/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Unidad 1 - Teoría de Decisión Guía Instruccional</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unidad-1" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-header__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Teoría de Decisión Guía Instruccional
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Unidad 1
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Teoría de Decisión Guía Instruccional" class="md-nav__button md-logo" aria-label="Teoría de Decisión Guía Instruccional" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Teoría de Decisión Guía Instruccional
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Inicio
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Contenidos
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Contenidos
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CUBIERTA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Cubierta
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CONTRAPORTADA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contraportada
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PORTADILLA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Portadilla
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INDICE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Indice
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INTRODUCCION/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Introducción
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PAUTAS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Pautas de Estudio de La guía Instruccional
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ICONOS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Iconos empleados en la guía
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo I
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Unidad 1
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 1
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#el-analisis-de-decisiones-importancia-y-delimitacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EL ANÁLISIS DE DECISIONES, IMPORTANCIA Y DELIMITACIÓN
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="EL ANÁLISIS DE DECISIONES, IMPORTANCIA Y DELIMITACIÓN">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introducción
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 1
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="OBJETIVO UNIDAD 1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sinopsis-del-contenido" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sinopsis del contenido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 1
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consultas-en-otros-libros" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTAS EN OTROS LIBROS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ampliacion-de-conocimientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      AMPLIACIÓN DE CONOCIMIENTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MODULOII/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Modulo II
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 5
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 6
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNIDAD8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unidad 8
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#el-analisis-de-decisiones-importancia-y-delimitacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EL ANÁLISIS DE DECISIONES, IMPORTANCIA Y DELIMITACIÓN
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="EL ANÁLISIS DE DECISIONES, IMPORTANCIA Y DELIMITACIÓN">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introducción
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objetivo-unidad-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      OBJETIVO UNIDAD 1
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="OBJETIVO UNIDAD 1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sinopsis-del-contenido" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sinopsis del contenido
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instrucciones y recomendaciones para el estudio del contenido de la Unidad 1
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#para-recordar" class="md-nav__link">
+    <span class="md-ellipsis">
+      PARA RECORDAR
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consulta-en-la-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTA EN LA WEB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJEMPLO
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consultas-en-otros-libros" class="md-nav__link">
+    <span class="md-ellipsis">
+      CONSULTAS EN OTROS LIBROS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ampliacion-de-conocimientos" class="md-nav__link">
+    <span class="md-ellipsis">
+      AMPLIACIÓN DE CONOCIMIENTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ejercicios-propuestos" class="md-nav__link">
+    <span class="md-ellipsis">
+      EJERCICIOS PROPUESTOS
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respuesta-del-ejercicio-de-autoevaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unidad-1">UNIDAD 1</h1>
+<h2 id="el-analisis-de-decisiones-importancia-y-delimitacion">EL ANÁLISIS DE DECISIONES, IMPORTANCIA Y DELIMITACIÓN</h2>
+<h3 id="introduccion">Introducción</h3>
+<p>La <strong>toma de decisiones</strong> es un proceso de selección entre cursos alternativos de acción basado en un conjunto de criterios para alcanzar uno o más objetivos. De acuerdo con ello, se dice, en términos generales, que la toma de decisión se inicia al identificar y definir el problema y termina con la selección de una alternativa. Considerando lo anterior, al estudiar esta primera unidad, la cual forma parte de los contenidos desarrollados en el trabajo práctico de la asignatura, el estudiante conocerá el <strong>análisis de decisiones</strong> y su importancia en la delimitación de su campo de acción. Igualmente, podrá identificar los <strong>elementos de un problema de decisión</strong>, considerando la situación objeto de estudio.</p>
+<h3 id="objetivo-unidad-1">OBJETIVO UNIDAD 1</h3>
+<p>Identificar los elementos que conforman un problema de decisión, dada una situación de decisiones bajo incertidumbre.</p>
+<h4 id="sinopsis-del-contenido">Sinopsis del contenido</h4>
+<p>Importancia, origen y campo de acción del análisis de decisiones. Definición de decisión. Distinción entre buenas decisiones y buenos resultados. Elementos de un problema de decisiones. Clasificación de las situaciones o problemas de decisión.</p>
+<h4 id="instrucciones-y-recomendaciones-para-el-estudio-del-contenido-de-la-unidad-1">Instrucciones y recomendaciones para el estudio del contenido de la Unidad 1</h4>
+<ol>
+<li>Estudie en el texto "UNA Teoría de Decisiones", la Unidad 1 "El Análisis de decisiones, Importancia y delimitación", con el propósito de conocer el contenido relacionado con la unidad.</li>
+<li>Identifique los conceptos más importantes utilizados en el contenido de la unidad para facilitar su aplicación en la resolución de los ejercicios propuestos.</li>
+<li>Realice el ejercicio de autoevaluación que se encuentra al final de la unidad para verificar los conocimientos adquiridos con el estudio de los contenidos definidos y realice la retroalimentación correspondiente, ya sea con su grupo de trabajo o con el asesor académico de la asignatura.</li>
+<li>Estudie en el texto de la "Selección de Lecturas UNA" de la asignatura, la lectura 1.1 "Elementos de un problema de decisiones", para identificar conceptos que sirvan como complemento a los identificados en 1.2.</li>
+<li>Estudie en el texto de "Selección de Lecturas UNA" de la asignatura, la lectura 1.2 "Decisiones en condiciones de riesgo", para identificar conceptos que sirvan como complemento a los identificados en 1.2.</li>
+<li>Estudie en el texto de "Selección de Lecturas UNA" de la asignatura, la lectura 1.3 "El problema de decisiones de Manolo Villegas", para identificar conceptos que sirvan como complemento a los identificados en 1.2.</li>
+</ol>
+<hr />
+<h3 id="para-recordar">PARA RECORDAR</h3>
+<p><strong>Decisión</strong>: Es un proceso que lleva a la selección de una acción, acto o curso de acción determinado entre un conjunto de alternativas orientado a conseguir un objetivo. Se puede decir que la decisión es un proceso previo a la acción.</p>
+<p><strong>Ejemplo</strong>: Se inicia el proceso de inscripción en la UNA y el sistema presenta la oferta académica para el nuevo lapso a cada estudiante, según su situación. Un estudiante piensa inscribir las asignaturas que va a cursar en el próximo semestre. Para ello, antes de inscribir, deberá considerar materias aprobadas, prelación, modalidad de evaluación, fecha de presentación de pruebas, cantidad de objetivos, criterio de dominio, contenido, si tiene o no asesor, si tiene trabajo práctico, entre otros. Todo ello le permite al <strong>decisor</strong>, en este caso el estudiante, identificar los aspectos relevantes como ayuda en su decisión relacionada a las asignaturas a considerar, evaluando las siguientes <strong>alternativas</strong>: inscribir la asignatura, no inscribirla o inscribir por avance. Se debe resaltar que el proceso de evaluación de alternativas será realizado por el estudiante para cada asignatura. Igualmente, la selección de las alternativas dependerá de la meta u objetivo que desea alcanzar el estudiante en el nuevo lapso académico.</p>
+<p><strong>Decisor</strong>: Es la persona que toma las decisiones, es el encargado de realizar la selección de alternativas de la mejor manera, en función de sus objetivos.</p>
+<p>Según el ejemplo anterior, el estudiante es el decisor ya que deberá decidir la acción a tomar en relación con su inscripción, considerando los criterios de decisión y las alternativas.</p>
+<p><strong>Alternativas</strong>: Se presentan cuando en una situación se requiere optar o elegir entre dos o más cosas diferentes o dos o más posibilidades de acción, de las cuales se escogerá la más adecuada.</p>
+<p>Si se considera el ejemplo de las inscripciones en la UNA, las alternativas que tiene el estudiante son: inscribir la asignatura, no inscribirla o inscribirla por avance.</p>
+<p><strong>Estados de la naturaleza o escenarios</strong>: Son las condiciones o fuerzas del entorno (sucesos y hechos) que el decisor no puede controlar pero que pueden influir a futuro en los resultados de sus decisiones. Estas fuerzas pueden ir desde nuevas tecnologías o la presencia de nuevos competidores en un mercado hasta nuevas leyes o disturbios políticos.</p>
+<p>Los estados de la naturaleza o escenarios de decisión se presentan en:</p>
+<p>a. <strong>Certidumbre</strong>: cuando el decisor conoce el problema y los estados de la naturaleza con absoluta certeza. En este caso, las alternativas de solución planteadas van a causar siempre resultados conocidos, por lo que al tomar la decisión solo se debe pensar en la alternativa con mayor beneficio.</p>
+<p>b. <strong>Riesgo</strong>: cuando se conoce el problema, las posibles soluciones, cuáles pueden presentarse y su probabilidad, pero no se sabe qué estados se presentarán. En estos casos se pueden usar modelos matemáticos o probabilidad objetiva/subjetiva para estimar el posible resultado (se debe recordar la <strong>probabilidad</strong> como el porcentaje de ocurrencia de un resultado específico si un individuo tomara muchas veces una misma decisión. El ejemplo de probabilidad más común es el lanzamiento de una moneda; dado un número suficiente de lanzamientos, el 50 por ciento de las veces aparecerá la cara y el otro 50 por ciento restante aparecerá cruz. Con la probabilidad objetiva puede ocurrir un resultado específico basándose en hechos confirmados, números concretos o examinando expedientes anteriores. Por otro lado, la <strong>probabilidad subjetiva</strong> es la apreciación basada en juicios y opiniones personales en relación con la ocurrencia de un resultado específico; estos juicios dependen de la intuición, experiencia previa en situaciones similares, conocimientos y rasgos personales).</p>
+<p>c. <strong>Incertidumbre</strong>: condición donde el individuo no dispone de información necesaria para asignar probabilidades a los resultados de las soluciones alternativas. De acuerdo con ello, la incertidumbre puede dificultar la definición del problema, identificar alternativas y posibles resultados.</p>
+<p><strong>Ejemplo</strong>: Al realizar la inversión de una cantidad de dinero, se puede pensar en el retorno fijo sobre la inversión, como en el caso de una cuenta en un banco con interés fijo. Pero si se aplica a una empresa, se tiene un negocio cuyo resultado puede ir desde un gran éxito hasta un fracaso, es decir, la ganancia no es fija y depende del éxito a obtener. Si no se puede evaluar qué tan factible es cada monto posible de ganancia, entonces se tiene una situación de incertidumbre. Por el contrario, si se puede tener una idea de la probabilidad de los diferentes resultados, entonces se está presente ante una situación de riesgo.</p>
+<p><strong>Objetivo</strong>: Proporciona una orientación para regir el comportamiento del decisor.</p>
+<p><strong>Ejemplo</strong>: De acuerdo con el proceso de inscripción del estudiante UNA referido anteriormente, el objetivo que el estudiante (decisor) puede plantearse es inscribir un número de asignaturas que le permitan organizar y distribuir el tiempo de estudio de la mejor manera posible durante el lapso académico.</p>
+<p><strong>Resultados</strong>: Son situaciones describibles públicamente que ocurrirían cuando se lleva a cabo la alternativa que se ha seleccionado.</p>
+<p><strong>Ejemplo</strong>: Los posibles resultados que puede obtener el estudiante al finalizar el lapso académico es aprobar todas las asignaturas inscritas, aprobar el 75% o más de las asignaturas inscritas, aprobar el 50% de las asignaturas inscritas, aprobar menos del 50% de las asignaturas inscritas o no aprobar ninguna.</p>
+<p><strong>Toma de decisión</strong>: En líneas generales, la toma de una decisión implica:</p>
+<ol>
+<li><strong>Definir el propósito</strong>, es decir, qué es exactamente lo que se debe decidir a partir de la información obtenida del diagnóstico del problema, todo ello orientado al planteamiento de la situación en términos decisorios. Por ejemplo, determinar si se debe otorgar un descuento adicional a un cliente nuevo considerando su solicitud de un gran pedido de mercancía y su amenaza de cancelarlo si no se le otorga el máximo descuento posible.</li>
+<li><strong>Listar las alternativas disponibles</strong> a partir de la identificación de las posibles opciones. Para ello, el decisor necesita reunir toda la información necesaria acerca de cada una de las alternativas. Retomando el ejemplo anterior, el decisor deberá indagar acerca de las políticas de descuentos de la empresa, para saber si, de acuerdo con ellas, procede o no el descuento.</li>
+<li>
+<p><strong>Evaluar las alternativas</strong> identificando los pros y contras de cada una. En este sentido, el decisor generalmente busca soluciones fáciles, utilizando ideas que se han observado o intentado con anterioridad, o bien sigue el consejo de otros que se han enfrentado a problemas similares. Se debe igualmente identificar las decisiones posibles y sus consecuencias, referidas a aspectos cuantificables, como ingresos, costos, ganancias o aspectos cualitativos como imagen, satisfacción del cliente o ambiente laboral. Considerando el ejemplo anterior, se plantea la interrogante relacionada a ¿se debe otorgar el descuento adicional a este cliente, aun cuando la política indica que debe tener un año como cliente y haber realizado al menos diez pedidos? Como alternativa se tienen las siguientes:</p>
+<ol>
+<li>Otorgar el descuento pasando por encima de la política y sin consultarlo con el director.</li>
+<li>Seguir al pie de la letra la política, no otorgar el descuento y perder el pedido.</li>
+<li>Negociar con el director de ventas para que otorgue un descuento especial.</li>
+<li>Negociar con el cliente nuevo para que acepte el descuento máximo permitido.</li>
+</ol>
+</li>
+<li>
+<p><strong>Escoger entre las alternativas disponibles</strong> la mejor opción después de haber analizado todas las alternativas viables. De acuerdo a ello, es fundamental predecir las consecuencias de lo que sucedería al poner en práctica diversas opciones y los efectos sobre las medidas financieras u otras medidas de desarrollo. Siguiendo con el ejemplo, el decisor ha escogido como alternativa la opción de otorgarle el descuento especial al cliente previa negociación con el director de ventas. De esta forma no se tiene que saltar la política sin autorización ni tampoco se pierde un pedido muy atractivo.</p>
+</li>
+<li><strong>Convertir la alternativa seleccionada en acción</strong>, es decir, poner en marcha la alternativa elegida, considerando la necesidad de recursos especialmente designados y la participación de personas o departamentos.</li>
+</ol>
+<p><strong>Toma de decisiones en grupo</strong>: Generalmente, las decisiones se toman en grupo cuando los problemas son demasiado grandes o involucran a varias áreas funcionales de la empresa, lo cual tiene como ventaja la posibilidad de sugerir una mayor cantidad de propuestas debido al aporte de diversos conocimientos y experiencias de sus integrantes. Además, se asumen mejor las consecuencias y la estrategia de solución es más completa. Por otro lado, se tiene como desventaja la tendencia del grupo a decidir con base en premisas comunes o situaciones conocidas, empleando más tiempo en decidir. Algunas veces, no llegan a tomar una decisión, esto último disminuye la efectividad de las decisiones tomadas.</p>
+<hr />
+<h3 id="consulta-en-la-web">CONSULTA EN LA WEB</h3>
+<ul>
+<li><strong>Teoría de la decisión</strong> </li>
+</ul>
+<p><a href="https://web.archive.org/web/20250502180320/https://www.auladeeconomia.com/decision.ppt">www.auladeeconomia.com/decision.ppt</a></p>
+<ul>
+<li><strong>Toma de decisiones</strong></li>
+</ul>
+<p><a href="https://web.archive.org/web/20140602051412/http://www.tuobra.unam.mx/obrasPDF/publicadas/040924182324.html">http://www.tuobra.unam.mx/obrasPDF/publicadas/040924182324.html</a></p>
+<ul>
+<li><strong>Herramientas para el Análisis de Decisión</strong></li>
+</ul>
+<p><a href="https://web.archive.org/web/20250614101738/http://home.ubalt.edu/ntsbarsh/opre640S/SpanishP.htm">http://home.ubalt.edu/ntsbarsh/opre640s/spanishp.htm</a></p>
+<ul>
+<li><strong>El proceso de toma de decisiones y de resolución de problemas</strong></li>
+</ul>
+<p><a href="https://www.google.com/search?q=http://www.cop.es/colegiados/m-00451/tomadecisiones.htm">http://www.cop.es/colegiados/m-00451/tomadecisiones.htm</a></p>
+<ul>
+<li><strong>Tema 4 La dirección de la empresa</strong></li>
+</ul>
+<p><a href="https://www.google.com/search?q=http://edu.jccm.es/ies/ojosguadiana/eco_4.pdf">http://edu.jccm.es/ies/ojosguadiana/eco_4.pdf</a></p>
+<hr />
+<h3 id="ejemplo">EJEMPLO</h3>
+<p>Se va a construir un espacio turístico y se tienen dos posibles ubicaciones A y B. Una cadena de centros comerciales (CC) está interesada en abrir uno cerca de este nuevo espacio, para lo cual debe decidir qué terreno comprar, considerando el precio del terreno y su valor de venta (las cantidades aparecen expresadas en BsF x <span class="arithmatex">\(10^4\)</span>).</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: center;">Precio del terreno</th>
+<th style="text-align: center;">Valor de venta del terreno</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Parcela en A</td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">8</td>
+</tr>
+<tr>
+<td style="text-align: left;">Parcela en B</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">6</td>
+</tr>
+</tbody>
+</table>
+<p>Como parte del análisis de las opciones de compra del terreno, se deben considerar las estimaciones realizadas en relación con las ganancias que se obtendrán a futuro, las cuales son 31 si el CC se construye cerca de A y 18 si se construye en B. De acuerdo con ello, las alternativas posibles de que dispone el decisor son las siguientes:</p>
+<p><span class="arithmatex">\(A_1\)</span>: Comprar la parcela en A</p>
+<p><span class="arithmatex">\(A_2\)</span>: Comprar la parcela en B</p>
+<p>Por otra parte, los posibles estados de la naturaleza son:</p>
+<p><span class="arithmatex">\(E_1\)</span>: El sitio turístico se construye en A</p>
+<p><span class="arithmatex">\(E_2\)</span>: El sitio turístico se construye en B</p>
+<p>De acuerdo con las alternativas y los posibles estados de la naturaleza identificados se tienen los siguientes resultados:</p>
+<p><span class="arithmatex">\(R_1\)</span>: El espacio turístico se construye en A y la cadena de CC compra en A.</p>
+<p><span class="arithmatex">\(R_2\)</span>: El espacio turístico se construye en A y la cadena de CC compra en B.</p>
+<p><span class="arithmatex">\(R_3\)</span>: El espacio turístico se construye en B y la cadena de CC compra en A.</p>
+<p><span class="arithmatex">\(R_4\)</span>: El espacio turístico se construye en B y la cadena de CC compra en B.</p>
+<p>Consulte en el texto de la "Selección de Lecturas UNA", la lectura 1.3 "El problema de decisiones de Manolo Villegas", para complementar con este ejemplo la definición y aplicación de los conceptos de la unidad.</p>
+<hr />
+<h3 id="consultas-en-otros-libros">CONSULTAS EN OTROS LIBROS</h3>
+<p>Para complementar la información utilizada hasta el momento, solicite en la Sala de Recursos Múltiples/Biblioteca de su Centro Local, el libro "Investigación de Operaciones El arte de la toma de decisiones". Año de publicación 1996. <span class="arithmatex">\(1^a\)</span> Edición. Autores: Kamlesh Mathur y Daniel Solow. Editorial: Prentice Hall. En este libro consulte el Capítulo 11 "Análisis de Decisiones" en la página 570, específicamente los puntos 11.1 y 11.1.1 relacionados a la Teoría de decisiones de nivel sencillo y a la formulación de problemas, página 572.</p>
+<hr />
+<h3 id="ampliacion-de-conocimientos">AMPLIACIÓN DE CONOCIMIENTOS</h3>
+<p>Para ampliar sus conocimientos, solicite en la Sala de Recursos Múltiples/Biblioteca de su Centro Local el libro "Análisis de la decisión empresarial". Año de publicación 1978. Autor: H. Raiffa. En este libro consulte el Capítulo 2 "Análisis del problema básico", específicamente los puntos 2.1 y 2.4 relacionados a los datos del problema, página 29 y al diagrama de flujo de la decisión, página 32.</p>
+<hr />
+<h3 id="ejercicio-de-autoevaluacion">EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p>Se va a construir una nueva dependencia de una empresa y se están considerando tres posibles ubicaciones A, B y C, para lo cual se debe decidir qué terreno se comprará. De acuerdo con ello, y según proyecciones hechas para los próximos 3 años, se hará un estimado de los ingresos considerando la posibilidad de presentarse las demandas alta, media y baja.</p>
+<p>Partiendo de la información proporcionada, identifique el problema de decisión que enfrenta la empresa, establezca las posibles alternativas, identifique las variables de estados de la naturaleza y el conjunto de consecuencias o resultados derivados de la combinación de alternativas y estados naturales.</p>
+<hr />
+<h3 id="ejercicios-propuestos">EJERCICIOS PROPUESTOS</h3>
+<ol>
+<li>Con el objeto de contar con definiciones claras para el estudio de la unidad y partiendo de las lecturas realizadas, con la ayuda del diccionario, la bibliografía recomendada y/o realizando búsquedas en Internet, defina con sus propias palabras los conceptos más relevantes estudiados en esta unidad, como son: decisión, problemas de decisión y elementos de los problemas de decisión.</li>
+<li>Intercambie los conceptos obtenidos con su grupo de estudio con el propósito de mejorar la comprensión de los conceptos y aclarar cualquier duda que pueda existir a partir de la retroalimentación.</li>
+<li>Represente en forma gráfica los pasos que se deben seguir en la identificación de un problema de decisión considerando sus elementos y características, con el objeto de establecer la relación entre los conceptos manejados.</li>
+<li>Considerando las especificaciones del trabajo práctico a resolver, identifique los elementos solicitados, tomando como base el ejemplo y el ejercicio de autoevaluación aquí presentados.</li>
+</ol>
+<p>Tome nota de las dudas que no haya podido resolver hasta el momento y consulte al asesor de su Centro Local.</p>
+<hr />
+<h3 id="respuesta-del-ejercicio-de-autoevaluacion">RESPUESTA DEL EJERCICIO DE AUTOEVALUACIÓN</h3>
+<p><strong>Problema de decisión</strong>:
+Decidir qué terreno comprar, considerando su ubicación y beneficios.</p>
+<p><strong>Alternativas</strong>:</p>
+<p><span class="arithmatex">\(A_1\)</span>: Construir en el lugar A</p>
+<p><span class="arithmatex">\(A_2\)</span>: Construir en el lugar B</p>
+<p><span class="arithmatex">\(A_3\)</span>: Construir en el lugar C</p>
+<p><strong>Estados de la naturaleza</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Estados de la naturaleza</th>
+<th style="text-align: left;">Demanda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">E1</td>
+<td style="text-align: left;">Alta</td>
+</tr>
+<tr>
+<td style="text-align: left;">E2</td>
+<td style="text-align: left;">Media</td>
+</tr>
+<tr>
+<td style="text-align: left;">E3</td>
+<td style="text-align: left;">Baja</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resultados posibles</strong>:</p>
+<p><span class="arithmatex">\(R_1\)</span>: Se construye en el lugar A y la demanda es alta.</p>
+<p><span class="arithmatex">\(R_2\)</span>: Se construye en el lugar A y la demanda es media.</p>
+<p><span class="arithmatex">\(R_3\)</span>: Se construye en el lugar A y la demanda es baja.</p>
+<p><span class="arithmatex">\(R_4\)</span>: Se construye en el lugar B y la demanda es alta.</p>
+<p><span class="arithmatex">\(R_5\)</span>: Se construye en el lugar B y la demanda es media.</p>
+<p><span class="arithmatex">\(R_6\)</span>: Se construye en el lugar B y la demanda es baja.</p>
+<p><span class="arithmatex">\(R_7\)</span>: Se construye en el lugar C y la demanda es alta.</p>
+<p><span class="arithmatex">\(R_8\)</span>: Se construye en el lugar C y la demanda es media.</p>
+<p><span class="arithmatex">\(R_9\)</span>: Se construye en el lugar C y la demanda es baja.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.footnote.tooltips"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+        <script src="../javascripts/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

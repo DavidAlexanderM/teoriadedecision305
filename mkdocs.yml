@@ -1,0 +1,69 @@
+site_name: Teoría de Decisión Guía Instruccional
+site_url: https://teoriadedecision.github.io/guia-instruccional
+theme:
+  language: es
+  name: material
+  features:
+    - content.footnote.tooltips
+  
+  palette:
+
+    # Palette toggle for automatic mode
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+
+    # Palette toggle for light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default 
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+markdown_extensions:
+  
+  - footnotes
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/katex.js
+  - https://unpkg.com/katex@0/dist/katex.min.js
+  - https://unpkg.com/katex@0/dist/contrib/auto-render.min.js
+
+extra_css:
+  - https://unpkg.com/katex@0/dist/katex.min.css
+
+nav:
+  - Inicio: index.md
+  - Contenidos:
+      - "Cubierta": "CUBIERTA.md"
+      - "Contraportada": CONTRAPORTADA.md
+      - "Portadilla": PORTADILLA.md
+      - "Indice": "INDICE.md"
+      - "Introducción": "INTRODUCCION.md"
+      - "Pautas de Estudio de La guía Instruccional": "PAUTAS.md"
+      - "Iconos empleados en la guía": "ICONOS.md"
+      - "Modulo I": "MODULOI.md"
+      - "Unidad 1": "UNIDAD1.md"
+      - "Modulo II": "MODULOII.md"
+      - "Unidad 5": "UNIDAD5.md"
+      - "Unidad 6": "UNIDAD6.md"
+      - "Unidad 8": "UNIDAD8.md"
